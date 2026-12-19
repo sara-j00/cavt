@@ -1,9 +1,11 @@
-import tempfile
+import os
 import unittest
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
-from pathlib import Path
+from uuid import uuid4
 
 from fastapi.testclient import TestClient
+from psycopg import sql
 
 import cavt_store as store
 from cavt_api import create_app
@@ -11,12 +13,26 @@ from cavt_api import create_app
 
 class AccessApiTests(unittest.TestCase):
     def setUp(self):
-        directory = self.enterContext(tempfile.TemporaryDirectory())
-        self.database = Path(directory) / "test.sqlite3"
-        self.passwords = store.seed_demo(self.database)
-        self.client = self.enterContext(TestClient(create_app(self.database)))
+        self.database_url = os.environ.get("CAVT_TEST_DATABASE_URL")
+        if not self.database_url:
+            self.skipTest("Set CAVT_TEST_DATABASE_URL to a PostgreSQL test database")
+        self.schema = f"cavt_test_{uuid4().hex}"
+        with closing(store.connect(self.database_url)) as db:
+            db.execute(sql.SQL("CREATE SCHEMA {}").format(sql.Identifier(self.schema)))
+        self.addCleanup(self.drop_schema)
+        self.passwords = store.seed_demo(self.database_url, schema=self.schema)
+        self.client = self.enterContext(
+            TestClient(create_app(self.database_url, schema=self.schema))
+        )
         self.admin = self.login("admin")
         self.employee = self.login("employee")
+
+    def drop_schema(self):
+        with closing(store.connect(self.database_url)) as db:
+            db.execute(sql.SQL("DROP SCHEMA {} CASCADE").format(sql.Identifier(self.schema)))
+
+    def connect(self):
+        return store.connect(self.database_url, schema=self.schema)
 
     def login(self, user):
         response = self.client.post(
@@ -73,7 +89,7 @@ class AccessApiTests(unittest.TestCase):
         role_id = self.create_reader()
         assignment = f"/admin/assignments/employee/{role_id}/procurement"
         self.assertEqual(self.client.put(assignment, headers=self.admin).status_code, 204)
-        with TestClient(create_app(self.database)) as second_app:
+        with TestClient(create_app(self.database_url, schema=self.schema)) as second_app:
             self.assertEqual(second_app.get("/documents/procurement-v2", headers=self.employee).status_code, 200)
         updated = self.client.put(
             f"/admin/roles/{role_id}", headers=self.admin,
@@ -107,9 +123,9 @@ class AccessApiTests(unittest.TestCase):
 
     def test_expired_sessions_are_rejected(self):
         token = self.employee["Authorization"].removeprefix("Bearer ")
-        with closing(store.connect(self.database)) as db, db:
+        with closing(self.connect()) as db, db.transaction():
             db.execute(
-                "UPDATE sessions SET expires_at = 0 WHERE token_hash = ?",
+                "UPDATE sessions SET expires_at = 0 WHERE token_hash = %s",
                 (store.session_hash(token),),
             )
         self.assertEqual(self.client.get("/auth/me", headers=self.employee).status_code, 401)
@@ -150,21 +166,29 @@ class AccessApiTests(unittest.TestCase):
             self.assertEqual(result.status_code, 404)
 
         manager_request = f"/file-access/requests/{ids['finance_manager']}"
-        accepted = self.client.post(
-            f"{manager_request}/decision", headers=owner, json={"decision": "approve"}
+        def approve(_):
+            return self.client.post(
+                f"{manager_request}/decision", headers=owner, json={"decision": "approve"}
+            )
+
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            decisions = list(executor.map(approve, range(2)))
+        self.assertEqual(sorted(response.status_code for response in decisions), [200, 409])
+        self.assertEqual(
+            next(response for response in decisions if response.status_code == 200).json()["status"],
+            "approved",
         )
-        self.assertEqual(accepted.json()["status"], "approved")
         self.assertEqual(self.client.get(payroll, headers=finance_manager).status_code, 200)
         self.assertEqual(self.client.get(payroll, headers=self.admin).status_code, 404)
         self.assertEqual(self.client.delete(f"{manager_request}/grant", headers=owner).status_code, 204)
         self.assertEqual(self.client.get(payroll, headers=finance_manager).status_code, 404)
         self.assertEqual(self.client.get("/documents/finance-v1", headers=finance_manager).status_code, 200)
-        with closing(store.connect(self.database)) as db:
+        with closing(self.connect()) as db:
             actions = {row["action"] for row in db.execute("SELECT action FROM audit_events")}
         self.assertTrue({"file_access.requested", "file_access.approved", "file_access.revoked"} <= actions)
 
     def test_file_owner_cannot_approve_their_own_request(self):
-        with closing(store.connect(self.database)) as db, db:
+        with closing(self.connect()) as db, db.transaction():
             db.execute("INSERT INTO document_access_owners VALUES ('payroll-v1', 'employee')")
         self.client.post(
             "/file-access/requests", headers=self.employee, json={"document_id": "payroll-v1"}
@@ -223,35 +247,26 @@ class AccessApiTests(unittest.TestCase):
         self.login("finance_manager")
 
     def test_existing_demo_accounts_are_preserved_when_setup_runs_again(self):
-        self.assertEqual(store.seed_demo(self.database), {})
+        self.assertEqual(store.seed_demo(self.database_url, schema=self.schema), {})
         self.login("employee")
 
-    def test_setup_upgrades_legacy_document_schema_and_keeps_existing_sessions(self):
-        with closing(store.connect(self.database)) as db, db:
-            db.execute("DELETE FROM document_access_owners WHERE document_id = 'payroll-v1'")
-            db.execute("DELETE FROM documents WHERE id = 'payroll-v1'")
-            db.execute("DELETE FROM role_assignments WHERE user_id = 'finance_manager'")
-            db.execute("DELETE FROM accounts WHERE user_id IN ('finance_manager', 'payroll_owner')")
-            db.execute("DELETE FROM users WHERE id IN ('finance_manager', 'payroll_owner')")
-            db.execute("ALTER TABLE documents DROP COLUMN restricted")
-
-        added = store.seed_demo(self.database)
-        self.assertEqual(set(added), {"finance_manager", "payroll_owner"})
-        self.assertEqual(self.client.get("/auth/me", headers=self.employee).status_code, 200)
-        self.login("employee")
-        self.passwords.update(added)
-        manager = self.login("finance_manager")
-        self.assertEqual(self.client.get("/documents/finance-v1", headers=manager).status_code, 200)
-        self.assertEqual(self.client.get("/documents/payroll-v1", headers=manager).status_code, 404)
+    def test_pgvector_is_available_in_the_application_database(self):
+        with closing(self.connect()) as db:
+            row = db.execute(
+                "SELECT '[1,2,3]'::vector <-> '[1,2,4]'::vector AS distance"
+            ).fetchone()
+        self.assertEqual(row["distance"], 1.0)
+        finance = self.login("finance_manager")
+        self.assertEqual(self.client.get("/documents/finance-v1", headers=finance).status_code, 200)
 
     def test_trusted_operator_can_protect_an_existing_file(self):
         manager = self.login("finance_manager")
         path = "/documents/finance-v1"
         self.assertEqual(self.client.get(path, headers=manager).status_code, 200)
         with self.assertRaisesRegex(ValueError, "Approval owner account not found"):
-            store.protect_file(self.database, "finance-v1", "missing-user")
+            store.protect_file(self.database_url, "finance-v1", "missing-user", schema=self.schema)
         self.assertEqual(self.client.get(path, headers=manager).status_code, 200)
-        store.protect_file(self.database, "finance-v1", "payroll_owner")
+        store.protect_file(self.database_url, "finance-v1", "payroll_owner", schema=self.schema)
         self.assertEqual(self.client.get(path, headers=manager).status_code, 404)
         self.client.post(
             "/file-access/requests", headers=manager, json={"document_id": "finance-v1"}

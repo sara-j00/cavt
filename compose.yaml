@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:1.0.0-pg17
+    environment:
+      POSTGRES_DB: cavt
+      POSTGRES_USER: cavt
+      POSTGRES_PASSWORD: ${CAVT_DB_PASSWORD:?Set CAVT_DB_PASSWORD}
+    ports:
+      - "127.0.0.1:${CAVT_DB_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U cavt -d cavt"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  postgres_data:

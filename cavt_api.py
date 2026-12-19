@@ -2,9 +2,7 @@
 
 import argparse
 import os
-import sqlite3
 from contextlib import asynccontextmanager, closing
-from pathlib import Path
 from typing import Annotated, Literal
 
 from fastapi import Depends, FastAPI, HTTPException, Request, Response
@@ -12,12 +10,13 @@ from fastapi import Path as PathParameter
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
+from psycopg import Connection, errors
+from psycopg.rows import DictRow
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
 import cavt_store as store
 
 
-DATABASE_PATH = Path(os.environ.get("CAVT_DB_PATH", ".cavt-data/cavt.sqlite3"))
 Identifier = Annotated[str, PathParameter(min_length=1, max_length=100)]
 RoleId = Annotated[int, PathParameter(gt=0, le=2**63 - 1)]
 FileRequestId = Annotated[int, PathParameter(gt=0, le=2**63 - 1)]
@@ -57,31 +56,40 @@ class RoleInput(BaseModel):
     permissions: list[str] = Field(max_length=30)
 
 
-def create_app(database_path: Path) -> FastAPI:
+def configured_database_url() -> str:
+    database_url = os.environ.get("CAVT_DATABASE_URL")
+    if not database_url:
+        raise RuntimeError("Set CAVT_DATABASE_URL to your PostgreSQL connection URL")
+    return database_url
+
+
+def create_app(database_url: str | None = None, *, schema: str = "public") -> FastAPI:
+    def connect():
+        return store.connect(database_url or configured_database_url(), schema=schema)
+
     @asynccontextmanager
     async def lifespan(_app: FastAPI):
-        database_path.parent.mkdir(parents=True, exist_ok=True)
-        with closing(store.connect(database_path)) as db:
+        with closing(connect()) as db:
             store.initialize_database(db)
         yield
 
     app = FastAPI(title="CAVT access prototype", lifespan=lifespan)
 
     def get_db():
-        with closing(store.connect(database_path)) as db:
+        with closing(connect()) as db:
             yield db
 
-    Database = Annotated[sqlite3.Connection, Depends(get_db)]
+    Database = Annotated[Connection[DictRow], Depends(get_db)]
     Credentials = Annotated[HTTPAuthorizationCredentials | None, Depends(bearer)]
 
-    def current_user(credentials: Credentials, db: Database) -> sqlite3.Row:
+    def current_user(credentials: Credentials, db: Database) -> DictRow:
         if credentials:
             user = store.session_user(db, credentials.credentials)
             if user is not None:
                 return user
         raise HTTPException(401, "Sign in required", headers={"WWW-Authenticate": "Bearer"})
 
-    User = Annotated[sqlite3.Row, Depends(current_user)]
+    User = Annotated[DictRow, Depends(current_user)]
 
     def require_admin(user: User) -> str:
         if not user["is_admin"]:
@@ -106,7 +114,7 @@ def create_app(database_path: Path) -> FastAPI:
         return {"status": "ok"}
 
     def verify_password(
-        db: sqlite3.Connection, request: Request, user_id: str, password: str
+        db: Connection[DictRow], request: Request, user_id: str, password: str
     ) -> bytes:
         address = request.client.host if request.client else "unknown"
         retry_after = store.reserve_password_attempt(db, user_id, address)
@@ -137,9 +145,9 @@ def create_app(database_path: Path) -> FastAPI:
 
     @app.delete("/auth/session", status_code=204)
     def logout(_user: User, credentials: Credentials, db: Database):
-        with db:
+        with db.transaction():
             db.execute(
-                "DELETE FROM sessions WHERE token_hash = ?",
+                "DELETE FROM sessions WHERE token_hash = %s",
                 (store.session_hash(credentials.credentials),),
             )
         return Response(status_code=204)
@@ -176,7 +184,7 @@ def create_app(database_path: Path) -> FastAPI:
                 role["permissions"].append(row["permission"])
         return list(roles.values())
 
-    def permission_names(db: sqlite3.Connection, body: RoleInput) -> list[str]:
+    def permission_names(db: Connection[DictRow], body: RoleInput) -> list[str]:
         permissions = set(body.permissions)
         known = {row["name"] for row in db.execute("SELECT name FROM permissions")}
         if permissions - known:
@@ -187,10 +195,10 @@ def create_app(database_path: Path) -> FastAPI:
     def add_role(body: RoleInput, admin: Admin, db: Database):
         permissions = permission_names(db, body)
         try:
-            with db:
+            with db.transaction():
                 role_id = store.create_role(db, body.name, permissions)
                 store.audit(db, admin, "role.created", str(role_id))
-        except sqlite3.IntegrityError as error:
+        except errors.UniqueViolation as error:
             raise HTTPException(409, "Role name already exists") from error
         return {"id": role_id, "name": body.name, "permissions": permissions}
 
@@ -198,13 +206,13 @@ def create_app(database_path: Path) -> FastAPI:
     def update_role(role_id: RoleId, body: RoleInput, admin: Admin, db: Database):
         permissions = permission_names(db, body)
         try:
-            with db:
-                updated = db.execute("UPDATE roles SET name = ? WHERE id = ?", (body.name, role_id))
+            with db.transaction():
+                updated = db.execute("UPDATE roles SET name = %s WHERE id = %s", (body.name, role_id))
                 if not updated.rowcount:
                     raise HTTPException(404, "Role not found")
                 store.replace_permissions(db, role_id, permissions)
                 store.audit(db, admin, "role.updated", str(role_id))
-        except sqlite3.IntegrityError as error:
+        except errors.UniqueViolation as error:
             raise HTTPException(409, "Role name already exists") from error
         return {"id": role_id, "name": body.name, "permissions": permissions}
 
@@ -219,10 +227,10 @@ def create_app(database_path: Path) -> FastAPI:
     @app.put("/admin/assignments/{user_id}/{role_id}/{folder_id}", status_code=204)
     def assign_role(user_id: Identifier, role_id: RoleId, folder_id: Identifier, admin: Admin, db: Database):
         try:
-            with db:
+            with db.transaction():
                 if store.grant_role(db, user_id, role_id, folder_id):
                     store.audit(db, admin, "role.granted", f"{user_id}/{role_id}/{folder_id}")
-        except sqlite3.IntegrityError as error:
+        except errors.ForeignKeyViolation as error:
             raise HTTPException(404, "User, role, or folder not found") from error
         return Response(status_code=204)
 
@@ -230,7 +238,7 @@ def create_app(database_path: Path) -> FastAPI:
     def remove_assignment(
         user_id: Identifier, role_id: RoleId, folder_id: Identifier, admin: Admin, db: Database
     ):
-        with db:
+        with db.transaction():
             if store.revoke_role(db, user_id, role_id, folder_id):
                 store.audit(db, admin, "role.revoked", f"{user_id}/{role_id}/{folder_id}")
         return Response(status_code=204)
@@ -240,7 +248,9 @@ def create_app(database_path: Path) -> FastAPI:
         return [
             dict(row) for row in db.execute(
                 """
-                SELECT occurred_at, actor_id, action, target FROM audit_events
+                SELECT to_char(occurred_at AT TIME ZONE 'UTC', 'YYYY-MM-DD HH24:MI:SS') AS occurred_at,
+                       actor_id, action, target
+                FROM audit_events
                 WHERE action NOT LIKE 'file_access.%'
                 ORDER BY id DESC LIMIT 100
                 """
@@ -249,7 +259,7 @@ def create_app(database_path: Path) -> FastAPI:
 
     @app.post("/file-access/requests", status_code=202)
     def request_file_access(body: FileAccessRequest, user: User, db: Database):
-        with db:
+        with db.transaction():
             store.request_file_access(db, user["user_id"], body.document_id)
         return {"status": "received"}
 
@@ -262,8 +272,7 @@ def create_app(database_path: Path) -> FastAPI:
         request_id: FileRequestId, body: FileAccessDecision, user: User, db: Database
     ):
         owner_id = user["user_id"]
-        with db:
-            db.execute("BEGIN IMMEDIATE")
+        with db.transaction():
             access = store.owned_access_request(db, owner_id, request_id)
             if access is None:
                 raise HTTPException(404, "Access request not found")
@@ -277,8 +286,7 @@ def create_app(database_path: Path) -> FastAPI:
     @app.delete("/file-access/requests/{request_id}/grant", status_code=204)
     def revoke_file_access(request_id: FileRequestId, user: User, db: Database):
         owner_id = user["user_id"]
-        with db:
-            db.execute("BEGIN IMMEDIATE")
+        with db.transaction():
             access = store.owned_access_request(db, owner_id, request_id)
             if access is None:
                 raise HTTPException(404, "Access request not found")
@@ -296,7 +304,7 @@ def create_app(database_path: Path) -> FastAPI:
     def document(document_id: Identifier, user: User, db: Database):
         doc = store.read_document(db, user["user_id"], document_id)
         if doc is None:
-            with db:
+            with db.transaction():
                 store.audit(db, user["user_id"], "document.unavailable", "document")
             raise HTTPException(404, "Document not found")
         return dict(doc)
@@ -304,7 +312,7 @@ def create_app(database_path: Path) -> FastAPI:
     return app
 
 
-app = create_app(DATABASE_PATH)
+app = create_app()
 
 
 def main() -> None:
@@ -315,14 +323,18 @@ def main() -> None:
     protect.add_argument("document_id")
     protect.add_argument("--owner", required=True)
     args = parser.parse_args()
+    try:
+        database_url = configured_database_url()
+    except RuntimeError as error:
+        parser.exit(1, f"{error}\n")
     if args.command == "protect-file":
         try:
-            store.protect_file(DATABASE_PATH, args.document_id, args.owner)
+            store.protect_file(database_url, args.document_id, args.owner)
         except ValueError as error:
             parser.exit(1, f"{error}\n")
         print("File restriction and approval owner saved.")
         return
-    credentials = store.seed_demo(DATABASE_PATH)
+    credentials = store.seed_demo(database_url)
     if not credentials:
         print("All demo accounts already exist. Existing passwords were kept.")
         return
