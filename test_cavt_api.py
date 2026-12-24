@@ -50,6 +50,158 @@ class AccessApiTests(unittest.TestCase):
         self.assertEqual(response.status_code, 201)
         return response.json()["id"]
 
+    def grant_document_permissions(self, user, permissions, folder="procurement"):
+        response = self.client.post(
+            "/admin/roles", headers=self.admin,
+            json={"name": f"Document workflow {uuid4().hex}", "permissions": permissions},
+        )
+        self.assertEqual(response.status_code, 201)
+        assignment = f"/admin/assignments/{user}/{response.json()['id']}/{folder}"
+        self.assertEqual(self.client.put(assignment, headers=self.admin).status_code, 204)
+        return assignment
+
+    def test_new_documents_are_visible_to_readers_only_after_approval(self):
+        self.grant_document_permissions("employee", [store.WRITE_DOCUMENTS])
+        self.grant_document_permissions("finance_manager", [store.REVIEW_DOCUMENTS])
+        self.grant_document_permissions("payroll_owner", [store.READ_DOCUMENTS])
+        reviewer = self.login("finance_manager")
+        reader = self.login("payroll_owner")
+        draft = {"folder_id": "procurement", "version": "v1",
+                 "title": "إجراء شراء جديد", "content": "يتطلب الشراء موافقة المدير."}
+        created = self.client.post("/documents", headers=self.employee, json=draft)
+        self.assertEqual(created.status_code, 201)
+        revision = created.json()
+        path = f"/documents/{revision['document_id']}"
+        version = f"{path}/versions/{revision['id']}"
+        self.assertEqual(revision["status"], "draft")
+        self.assertEqual(self.client.get(path, headers=reader).status_code, 404)
+        self.assertEqual(self.client.get(version, headers=reader).status_code, 404)
+        self.assertEqual(self.client.get(f"{path}/versions", headers=reader).status_code, 404)
+        self.assertNotIn(revision["document_id"], [doc["id"] for doc in self.client.get("/documents", headers=reader).json()])
+        self.assertEqual(self.client.get(version, headers=self.employee).json()["content"], draft["content"])
+        self.assertEqual(self.client.get("/document-reviews", headers=reviewer).json(), [])
+        self.assertEqual(self.client.post(f"{version}/submit", headers=self.employee).json()["status"], "in_review")
+        queue = self.client.get("/document-reviews", headers=reviewer).json()
+        self.assertEqual([item["id"] for item in queue], [revision["id"]])
+        self.assertEqual(self.client.get("/document-reviews", headers=reader).json(), [])
+        decision = self.client.post(f"{version}/decision", headers=reviewer, json={"decision": "approve"})
+        self.assertEqual(decision.status_code, 200)
+        self.assertEqual(decision.json()["reviewed_by"], "finance_manager")
+        self.assertEqual(self.client.get(path, headers=reader).json()["content"], draft["content"])
+        self.assertEqual(self.client.get(version, headers=reader).status_code, 200)
+        with TestClient(create_app(self.database_url, schema=self.schema)) as restarted:
+            self.assertEqual(restarted.get(path, headers=reader).json()["version"], "v1")
+        duplicate = self.client.post(f"{version}/decision", headers=reviewer, json={"decision": "approve"})
+        self.assertEqual(duplicate.status_code, 409)
+
+    def test_new_revisions_keep_the_approved_content_until_reviewed(self):
+        self.grant_document_permissions("employee", [store.READ_DOCUMENTS, store.WRITE_DOCUMENTS])
+        self.grant_document_permissions("finance_manager", [store.REVIEW_DOCUMENTS])
+        self.grant_document_permissions("payroll_owner", [store.READ_DOCUMENTS])
+        reviewer = self.login("finance_manager")
+        reader = self.login("payroll_owner")
+        path = "/documents/procurement-v2"
+        original = self.client.get(path, headers=reader).json()
+        original_version = self.client.get(f"{path}/versions", headers=reader).json()[0]
+        draft = {"version": "v3", "title": "Revised procedure", "content": "A draft requiring three quotations."}
+        created = self.client.post(f"{path}/versions", headers=self.employee, json=draft)
+        self.assertEqual(created.status_code, 201)
+        version = f"{path}/versions/{created.json()['id']}"
+        self.assertEqual(self.client.get(path, headers=reader).json(), original)
+        self.assertEqual(len(self.client.get(f"{path}/versions", headers=reader).json()), 1)
+        self.assertEqual(self.client.get(version, headers=reader).status_code, 404)
+        self.assertEqual(self.client.post(f"{path}/versions", headers=self.employee, json=draft).status_code, 409)
+        self.client.post(f"{version}/submit", headers=self.employee)
+
+        def approve(_):
+            return self.client.post(f"{version}/decision", headers=reviewer, json={"decision": "approve"})
+
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            decisions = list(executor.map(approve, range(2)))
+        self.assertEqual(sorted(result.status_code for result in decisions), [200, 409])
+        self.assertEqual(self.client.get(path, headers=reader).json()["version"], "v3")
+        history = self.client.get(f"{path}/versions/{original_version['id']}", headers=reader).json()
+        self.assertEqual(history["content"], original["content"])
+        with closing(self.connect()) as db:
+            event_count = db.execute(
+                "SELECT COUNT(*) AS count FROM audit_events WHERE action = 'document.version_approved'"
+            ).fetchone()["count"]
+        self.assertEqual(event_count, 1)
+
+    def test_workflow_permissions_and_self_review_are_enforced(self):
+        path = "/documents/procurement-v2"
+        draft = {"version": "v3", "title": "Draft", "content": "Unapproved text"}
+        self.assertEqual(self.client.post("/documents", json={**draft, "folder_id": "procurement"}).status_code, 401)
+        self.assertEqual(self.client.post("/documents", headers=self.admin, json={**draft, "folder_id": "procurement"}).status_code, 403)
+        self.grant_document_permissions("employee", [store.READ_DOCUMENTS])
+        self.assertEqual(self.client.post(f"{path}/versions", headers=self.employee, json=draft).status_code, 404)
+        assignment = self.grant_document_permissions("employee", [store.WRITE_DOCUMENTS, store.REVIEW_DOCUMENTS])
+        created = self.client.post(f"{path}/versions", headers=self.employee, json=draft)
+        version = f"{path}/versions/{created.json()['id']}"
+        self.assertEqual(self.client.post(f"{version}/decision", headers=self.employee, json={"decision": "approve"}).status_code, 403)
+        self.assertEqual(self.client.post(f"{version}/submit", headers=self.employee).status_code, 200)
+        self.assertEqual(self.client.post(f"{version}/decision", headers=self.admin, json={"decision": "approve"}).status_code, 404)
+        self.assertEqual(self.client.post(f"{version}/decision", headers=self.employee, json={"decision": "approve"}).status_code, 403)
+        self.client.delete(assignment, headers=self.admin)
+        self.assertEqual(self.client.get(version, headers=self.employee).status_code, 404)
+
+    def test_rejection_and_out_of_order_approval_preserve_the_published_revision(self):
+        self.grant_document_permissions("employee", [store.READ_DOCUMENTS, store.WRITE_DOCUMENTS])
+        self.grant_document_permissions("finance_manager", [store.REVIEW_DOCUMENTS])
+        reviewer = self.login("finance_manager")
+        path = "/documents/procurement-v2"
+        versions = []
+        for label in ("v3", "v4", "v5"):
+            created = self.client.post(
+                f"{path}/versions", headers=self.employee,
+                json={"version": label, "title": label, "content": f"Content for {label}"},
+            )
+            version = f"{path}/versions/{created.json()['id']}"
+            self.assertEqual(self.client.post(f"{version}/submit", headers=self.employee).status_code, 200)
+            versions.append(version)
+        rejected = self.client.post(f"{versions[0]}/decision", headers=reviewer, json={"decision": "reject"})
+        self.assertEqual(rejected.json()["status"], "rejected")
+        self.assertEqual(self.client.get(path, headers=self.employee).json()["version"], "v2")
+        self.assertEqual(self.client.post(f"{versions[0]}/submit", headers=self.employee).status_code, 409)
+        self.assertEqual(self.client.post(f"{versions[2]}/decision", headers=reviewer, json={"decision": "approve"}).status_code, 200)
+        self.assertEqual(self.client.post(f"{versions[1]}/decision", headers=reviewer, json={"decision": "approve"}).status_code, 409)
+        self.assertEqual(self.client.get(path, headers=self.employee).json()["version"], "v5")
+
+    def test_restricted_revision_history_requires_an_individual_file_grant(self):
+        manager = self.login("finance_manager")
+        self.grant_document_permissions("finance_manager", [store.WRITE_DOCUMENTS, store.REVIEW_DOCUMENTS], "finance")
+        path = "/documents/payroll-v1"
+        draft = {"version": "v2", "title": "Payroll draft", "content": "Synthetic restricted text"}
+        self.assertEqual(self.client.get(f"{path}/versions", headers=manager).status_code, 404)
+        self.assertEqual(self.client.post(f"{path}/versions", headers=manager, json=draft).status_code, 404)
+        owner = self.login("payroll_owner")
+        self.client.post("/file-access/requests", headers=manager, json={"document_id": "payroll-v1"})
+        request = self.client.get("/file-access/review", headers=owner).json()[0]
+        access_path = f"/file-access/requests/{request['id']}"
+        self.assertEqual(self.client.post(f"{access_path}/decision", headers=owner, json={"decision": "approve"}).status_code, 200)
+        created = self.client.post(f"{path}/versions", headers=manager, json=draft)
+        self.assertEqual(created.status_code, 201)
+        version = f"{path}/versions/{created.json()['id']}"
+        self.assertEqual(self.client.get(version, headers=manager).status_code, 200)
+        self.assertEqual(self.client.delete(f"{access_path}/grant", headers=owner).status_code, 204)
+        self.assertEqual(self.client.get(version, headers=manager).status_code, 404)
+        self.assertEqual(self.client.post(f"{version}/submit", headers=manager).status_code, 404)
+
+    def test_existing_records_are_backfilled_once_without_publishing_drafts(self):
+        self.grant_document_permissions("employee", [store.READ_DOCUMENTS, store.WRITE_DOCUMENTS])
+        draft = {"folder_id": "procurement", "version": "v1", "title": "Pending", "content": "Draft text"}
+        created = self.client.post("/documents", headers=self.employee, json=draft).json()
+        with closing(self.connect()) as db, db.transaction():
+            db.execute("DELETE FROM document_versions WHERE document_id = 'procurement-v2'")
+            db.execute("UPDATE documents SET version = '', title = '' WHERE id = 'procurement-v2'")
+        with closing(self.connect()) as db:
+            store.initialize_database(db)
+            store.initialize_database(db)
+            versions = db.execute("SELECT * FROM document_versions WHERE document_id = 'procurement-v2'").fetchall()
+        self.assertEqual(len(versions), 1)
+        self.assertEqual((versions[0]["status"], versions[0]["created_by"]), ("approved", None))
+        self.assertEqual(self.client.get(f"/documents/{created['document_id']}", headers=self.employee).status_code, 404)
+
     def test_document_access_follows_grants_and_revocations(self):
         procurement = "/documents/procurement-v2"
         finance = "/documents/finance-v1"

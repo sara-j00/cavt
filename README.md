@@ -72,6 +72,24 @@ docker compose up -d --wait db
 
 Try folder roles separately. As `admin`, create a role with `{"name":"Procurement Reader","permissions":["documents.read"]}`. Assign the returned role ID to `employee` for the `procurement` folder. Confirm the employee can read `procurement-v2`, then revoke the assignment and retry the same URL.
 
+## Document revisions and review
+
+The first document workflow accepts a title, version label, and plain text through the API. A document keeps a stable ID across revisions. Each revision stores its own text, author, status, and submission and review timestamps. Revision text is immutable. Corrections use a new revision and a new version label within that document.
+
+Folder roles now support `documents.write` and `documents.review` alongside `documents.read`. Writers can create documents, add revisions, and submit drafts. Reviewers can inspect drafts and approve or reject submitted revisions. A different person must review the author's revision. Writers and reviewers can see revision content within their assigned folders. Restricted files also require an individual file-access grant. Access-admin status alone grants none of these document permissions.
+
+Ordinary readers see approved revisions in the version history. The existing `GET /documents` and `GET /documents/{document_id}` endpoints expose the current approved title, label, and text. A new document becomes readable after its first approval. A draft or rejected revision leaves the previously approved text available. Approval of an older revision is blocked once a newer revision has been approved. Rejected revisions remain in history, and a correction starts with a new draft.
+
+Startup adds the revision table and preserves existing document records as approved revisions. The authors of those legacy records are unknown, so their author field is empty. This migration treats the existing readable records as the baseline and runs safely on repeated starts.
+
+To try the workflow with the local demo accounts:
+
+1. As `admin`, create a role with `{"name":"Procurement Editor","permissions":["documents.read","documents.write"]}` and assign it to `employee` for `procurement`. Create another role with `{"name":"Procurement Reviewer","permissions":["documents.read","documents.review"]}` and assign it to `finance_manager` for `procurement`.
+2. As `employee`, call `POST /documents` with `{"folder_id":"procurement","version":"v1","title":"New purchasing procedure","content":"Synthetic example: purchases require written approval."}`. Save the returned `document_id` and revision `id`.
+3. Submit that revision with `POST /documents/{document_id}/versions/{version_id}/submit`.
+4. As `finance_manager`, call `GET /document-reviews`, inspect the text with `GET /documents/{document_id}/versions/{version_id}`, and send `{"decision":"approve"}` to `POST /documents/{document_id}/versions/{version_id}/decision`.
+5. Open `GET /documents/{document_id}` as either account. Add a `v2` draft with `POST /documents/{document_id}/versions`, using the same fields as step 2 except `folder_id`. The ordinary read endpoint continues serving `v1` until `v2` is approved.
+
 ## Connect your part
 
 **Frontend.** Use `POST /auth/login` to get the token, `GET /auth/me` for the current user, and `GET /documents` for the initial list. Include `Authorization: Bearer <access_token>` on protected requests. A one-hour session expires automatically. If your dev server runs on another port, proxy `/api` to `http://127.0.0.1:8000` and strip the `/api` prefix. For example, a browser request to `/api/documents` should reach the backend as `/documents`. Every teammate runs their own local backend unless the team has a shared development URL.
@@ -87,8 +105,15 @@ Try folder roles separately. As `admin`, create a role with `{"name":"Procuremen
 | `GET /auth/me` | Returns the signed-in user's `user_id` and `is_admin`. |
 | `PUT /auth/password` | Send `current_password` and `new_password`. Success ends the account's existing sessions. |
 | `DELETE /auth/session` | Signs out the supplied session. |
-| `GET /documents` | Lists readable document metadata. |
-| `GET /documents/{document_id}` | Returns metadata and synthetic text if the user can read the file. |
+| `GET /documents` | Lists readable documents with an approved revision. |
+| `GET /documents/{document_id}` | Returns the current approved metadata and text if the user can read the file. |
+| `POST /documents` | Folder writer. Send `folder_id`, `version`, `title`, and `content`. Returns the initial draft, including its `document_id` and revision `id`. |
+| `GET /documents/{document_id}/versions` | Returns visible revision metadata. Readers see approved history. Writers and reviewers also see drafts and review decisions. |
+| `GET /documents/{document_id}/versions/{version_id}` | Returns one visible revision, including its text. |
+| `POST /documents/{document_id}/versions` | Folder writer. Send a unique `version` label, `title`, and `content` to add a draft. |
+| `POST /documents/{document_id}/versions/{version_id}/submit` | Folder writer. Moves a draft into review. |
+| `GET /document-reviews` | Folder reviewer. Lists revisions awaiting review. |
+| `POST /documents/{document_id}/versions/{version_id}/decision` | Independent folder reviewer. Send `{"decision":"approve"}` or `{"decision":"reject"}`. |
 | `GET /admin/catalog` | Admin. Returns valid permission names, user IDs, and folder IDs for forms. |
 | `GET /admin/roles` | Admin. Lists roles and their permissions. |
 | `POST /admin/roles` | Admin. Send `name` and `permissions`. Returns the new role ID. |

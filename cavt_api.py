@@ -20,6 +20,7 @@ import cavt_store as store
 Identifier = Annotated[str, PathParameter(min_length=1, max_length=100)]
 RoleId = Annotated[int, PathParameter(gt=0, le=2**63 - 1)]
 FileRequestId = Annotated[int, PathParameter(gt=0, le=2**63 - 1)]
+DocumentVersionId = Annotated[int, PathParameter(gt=0, le=2**63 - 1)]
 bearer = HTTPBearer(auto_error=False)
 
 
@@ -54,6 +55,24 @@ class RoleInput(BaseModel):
 
     name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=80)]
     permissions: list[str] = Field(max_length=30)
+
+
+class DocumentVersionInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    version: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=80)]
+    title: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=200)]
+    content: str = Field(min_length=1, max_length=1_000_000)
+
+
+class DocumentInput(DocumentVersionInput):
+    folder_id: str = Field(min_length=1, max_length=100)
+
+
+class DocumentDecision(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    decision: Literal["approve", "reject"]
 
 
 def configured_database_url() -> str:
@@ -308,6 +327,89 @@ def create_app(database_url: str | None = None, *, schema: str = "public") -> Fa
                 store.audit(db, user["user_id"], "document.unavailable", "document")
             raise HTTPException(404, "Document not found")
         return dict(doc)
+
+    @app.post("/documents", status_code=201)
+    def add_document(body: DocumentInput, user: User, db: Database):
+        with db.transaction():
+            if not store.folder_permission(db, user["user_id"], body.folder_id, store.WRITE_DOCUMENTS):
+                raise HTTPException(403, "Document creation requires write permission for the folder")
+            document_id = store.create_document(db, body.folder_id, body.title)
+            revision = store.add_document_version(
+                db, document_id, user["user_id"], body.version, body.title, body.content
+            )
+        return dict(revision)
+
+    @app.get("/documents/{document_id}/versions")
+    def versions(document_id: Identifier, user: User, db: Database):
+        revisions = store.document_versions(db, user["user_id"], document_id)
+        if not revisions:
+            raise HTTPException(404, "Document not found")
+        return [dict(revision) for revision in revisions]
+
+    @app.get("/documents/{document_id}/versions/{version_id}")
+    def version(document_id: Identifier, version_id: DocumentVersionId, user: User, db: Database):
+        revision = store.document_version(db, user["user_id"], document_id, version_id)
+        if revision is None:
+            raise HTTPException(404, "Document version not found")
+        return dict(revision)
+
+    @app.post("/documents/{document_id}/versions", status_code=201)
+    def add_version(document_id: Identifier, body: DocumentVersionInput, user: User, db: Database):
+        try:
+            with db.transaction():
+                if store.managed_document(db, user["user_id"], document_id, store.WRITE_DOCUMENTS) is None:
+                    raise HTTPException(404, "Document not found")
+                revision = store.add_document_version(
+                    db, document_id, user["user_id"], body.version, body.title, body.content
+                )
+        except errors.UniqueViolation as error:
+            raise HTTPException(409, "Version label already exists for this document") from error
+        return dict(revision)
+
+    def workflow_version(
+        db: Connection[DictRow], user_id: str, document_id: str, version_id: int, permission: str
+    ) -> DictRow:
+        if store.managed_document(db, user_id, document_id, permission) is None:
+            raise HTTPException(404, "Document version not found")
+        revision = store.document_version(db, user_id, document_id, version_id)
+        if revision is None:
+            raise HTTPException(404, "Document version not found")
+        return revision
+
+    @app.post("/documents/{document_id}/versions/{version_id}/submit")
+    def submit_version(document_id: Identifier, version_id: DocumentVersionId, user: User, db: Database):
+        with db.transaction():
+            revision = workflow_version(db, user["user_id"], document_id, version_id, store.WRITE_DOCUMENTS)
+            if revision["status"] != "draft":
+                raise HTTPException(409, "Only a draft can be submitted for review")
+            revision = store.submit_document_version(db, user["user_id"], version_id)
+        return dict(revision)
+
+    @app.get("/document-reviews")
+    def document_reviews(user: User, db: Database):
+        return [dict(revision) for revision in store.pending_document_reviews(db, user["user_id"])]
+
+    @app.post("/documents/{document_id}/versions/{version_id}/decision")
+    def decide_version(
+        document_id: Identifier, version_id: DocumentVersionId,
+        body: DocumentDecision, user: User, db: Database,
+    ):
+        with db.transaction():
+            revision = workflow_version(db, user["user_id"], document_id, version_id, store.REVIEW_DOCUMENTS)
+            if revision["created_by"] == user["user_id"]:
+                raise HTTPException(403, "Another reviewer must review your revision")
+            if revision["status"] != "in_review":
+                raise HTTPException(409, "Only a submitted revision can be reviewed")
+            if body.decision == "approve" and db.execute(
+                """
+                SELECT 1 FROM document_versions
+                WHERE document_id = %s AND status = 'approved' AND ordinal > %s
+                """,
+                (document_id, revision["ordinal"]),
+            ).fetchone():
+                raise HTTPException(409, "A newer revision has already been approved")
+            revision = store.decide_document_version(db, user["user_id"], version_id, body.decision == "approve")
+        return dict(revision)
 
     return app
 
