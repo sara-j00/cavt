@@ -1,0 +1,1502 @@
+[
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-001-IN due?",
+    "expected": "2026-04-28",
+    "citation": "LAB-001-001-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-001؟",
+    "expected": 14,
+    "citation": "LAB-001-001-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-001?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-001-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-001؟",
+    "expected": 2626,
+    "citation": "LAB-001-001-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-001?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-002-IN due?",
+    "expected": "2026-04-30",
+    "citation": "LAB-001-002-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-002؟",
+    "expected": 15,
+    "citation": "LAB-001-002-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-002?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-002-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-002؟",
+    "expected": 3125,
+    "citation": "LAB-001-002-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-002?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-003-IN due?",
+    "expected": "2026-05-02",
+    "citation": "LAB-001-003-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-003؟",
+    "expected": 16,
+    "citation": "LAB-001-003-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-003?",
+    "expected": "panel assembly",
+    "citation": "LAB-001-003-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-003؟",
+    "expected": 3585,
+    "citation": "LAB-001-003-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-003?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-004-IN due?",
+    "expected": "2026-05-04",
+    "citation": "LAB-001-004-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-004؟",
+    "expected": 17,
+    "citation": "LAB-001-004-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-004?",
+    "expected": "cable testing",
+    "citation": "LAB-001-004-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-004؟",
+    "expected": 2802,
+    "citation": "LAB-001-004-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-004?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-005-IN due?",
+    "expected": "2026-05-06",
+    "citation": "LAB-001-005-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-005؟",
+    "expected": 18,
+    "citation": "LAB-001-005-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-005?",
+    "expected": "temperature control",
+    "citation": "LAB-001-005-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-005؟",
+    "expected": 3234,
+    "citation": "LAB-001-005-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-005?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-006-IN due?",
+    "expected": "2026-05-08",
+    "citation": "LAB-001-006-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-006؟",
+    "expected": 19,
+    "citation": "LAB-001-006-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-006?",
+    "expected": "machine setup",
+    "citation": "LAB-001-006-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-006؟",
+    "expected": 2669,
+    "citation": "LAB-001-006-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-006?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-007-IN due?",
+    "expected": "2026-05-10",
+    "citation": "LAB-001-007-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-007؟",
+    "expected": 20,
+    "citation": "LAB-001-007-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-007?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-007-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-007؟",
+    "expected": 3609,
+    "citation": "LAB-001-007-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-007?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-008-IN due?",
+    "expected": "2026-04-30",
+    "citation": "LAB-001-008-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-008؟",
+    "expected": 21,
+    "citation": "LAB-001-008-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-008?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-008-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-008؟",
+    "expected": 2290,
+    "citation": "LAB-001-008-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-008?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-009-IN due?",
+    "expected": "2026-05-02",
+    "citation": "LAB-001-009-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-009؟",
+    "expected": 22,
+    "citation": "LAB-001-009-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-009?",
+    "expected": "panel assembly",
+    "citation": "LAB-001-009-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-009؟",
+    "expected": 2018,
+    "citation": "LAB-001-009-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-009?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-010-IN due?",
+    "expected": "2026-05-04",
+    "citation": "LAB-001-010-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-010؟",
+    "expected": 23,
+    "citation": "LAB-001-010-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-010?",
+    "expected": "cable testing",
+    "citation": "LAB-001-010-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-010؟",
+    "expected": 2845,
+    "citation": "LAB-001-010-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-010?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-011-IN due?",
+    "expected": "2026-05-06",
+    "citation": "LAB-001-011-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-011؟",
+    "expected": 24,
+    "citation": "LAB-001-011-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-011?",
+    "expected": "temperature control",
+    "citation": "LAB-001-011-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-011؟",
+    "expected": 4049,
+    "citation": "LAB-001-011-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-011?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-012-IN due?",
+    "expected": "2026-05-08",
+    "citation": "LAB-001-012-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-012؟",
+    "expected": 9,
+    "citation": "LAB-001-012-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-012?",
+    "expected": "machine setup",
+    "citation": "LAB-001-012-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-012؟",
+    "expected": 1386,
+    "citation": "LAB-001-012-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-012?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-013-IN due?",
+    "expected": "2026-05-10",
+    "citation": "LAB-001-013-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-013؟",
+    "expected": 10,
+    "citation": "LAB-001-013-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-013?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-013-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-013؟",
+    "expected": 1578,
+    "citation": "LAB-001-013-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-013?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-014-IN due?",
+    "expected": "2026-05-12",
+    "citation": "LAB-001-014-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-014؟",
+    "expected": 11,
+    "citation": "LAB-001-014-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-014?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-014-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-014؟",
+    "expected": 2605,
+    "citation": "LAB-001-014-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-014?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-015-IN due?",
+    "expected": "2026-05-14",
+    "citation": "LAB-001-015-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-015؟",
+    "expected": 12,
+    "citation": "LAB-001-015-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-015?",
+    "expected": "panel assembly",
+    "citation": "LAB-001-015-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-015؟",
+    "expected": 3345,
+    "citation": "LAB-001-015-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-015?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-016-IN due?",
+    "expected": "2026-05-16",
+    "citation": "LAB-001-016-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-016؟",
+    "expected": 13,
+    "citation": "LAB-001-016-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-016?",
+    "expected": "cable testing",
+    "citation": "LAB-001-016-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-016؟",
+    "expected": 1426,
+    "citation": "LAB-001-016-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-016?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-017-IN due?",
+    "expected": "2026-05-18",
+    "citation": "LAB-001-017-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-017؟",
+    "expected": 14,
+    "citation": "LAB-001-017-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-017?",
+    "expected": "temperature control",
+    "citation": "LAB-001-017-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-017؟",
+    "expected": 2330,
+    "citation": "LAB-001-017-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-017?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-018-IN due?",
+    "expected": "2026-05-20",
+    "citation": "LAB-001-018-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-018؟",
+    "expected": 15,
+    "citation": "LAB-001-018-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-018?",
+    "expected": "machine setup",
+    "citation": "LAB-001-018-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-018؟",
+    "expected": 2989,
+    "citation": "LAB-001-018-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-018?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-019-IN due?",
+    "expected": "2026-05-22",
+    "citation": "LAB-001-019-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-019؟",
+    "expected": 16,
+    "citation": "LAB-001-019-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-019?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-019-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-019؟",
+    "expected": 3433,
+    "citation": "LAB-001-019-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-019?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-020-IN due?",
+    "expected": "2026-05-12",
+    "citation": "LAB-001-020-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-020؟",
+    "expected": 17,
+    "citation": "LAB-001-020-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-020?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-020-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-020؟",
+    "expected": 1362,
+    "citation": "LAB-001-020-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-020?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-021-IN due?",
+    "expected": "2026-05-14",
+    "citation": "LAB-001-021-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-021؟",
+    "expected": 18,
+    "citation": "LAB-001-021-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-021?",
+    "expected": "panel assembly",
+    "citation": "LAB-001-021-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-021؟",
+    "expected": 1898,
+    "citation": "LAB-001-021-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-021?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-022-IN due?",
+    "expected": "2026-05-16",
+    "citation": "LAB-001-022-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-022؟",
+    "expected": 19,
+    "citation": "LAB-001-022-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-022?",
+    "expected": "cable testing",
+    "citation": "LAB-001-022-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-022؟",
+    "expected": 2261,
+    "citation": "LAB-001-022-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-022?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-023-IN due?",
+    "expected": "2026-05-18",
+    "citation": "LAB-001-023-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-023؟",
+    "expected": 20,
+    "citation": "LAB-001-023-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-023?",
+    "expected": "temperature control",
+    "citation": "LAB-001-023-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-023؟",
+    "expected": 3505,
+    "citation": "LAB-001-023-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-023?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-024-IN due?",
+    "expected": "2026-05-20",
+    "citation": "LAB-001-024-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-024؟",
+    "expected": 21,
+    "citation": "LAB-001-024-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-024?",
+    "expected": "machine setup",
+    "citation": "LAB-001-024-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-024؟",
+    "expected": 1386,
+    "citation": "LAB-001-024-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-024?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-025-IN due?",
+    "expected": "2026-05-22",
+    "citation": "LAB-001-025-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-025؟",
+    "expected": 22,
+    "citation": "LAB-001-025-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-025?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-025-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-025؟",
+    "expected": 1706,
+    "citation": "LAB-001-025-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-025?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-026-IN due?",
+    "expected": "2026-05-24",
+    "citation": "LAB-001-026-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-026؟",
+    "expected": 23,
+    "citation": "LAB-001-026-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-026?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-026-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-026؟",
+    "expected": 2821,
+    "citation": "LAB-001-026-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-026?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-027-IN due?",
+    "expected": "2026-05-26",
+    "citation": "LAB-001-027-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-027؟",
+    "expected": 24,
+    "citation": "LAB-001-027-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-027?",
+    "expected": "panel assembly",
+    "citation": "LAB-001-027-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-027؟",
+    "expected": 3473,
+    "citation": "LAB-001-027-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-027?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-028-IN due?",
+    "expected": "2026-05-28",
+    "citation": "LAB-001-028-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-028؟",
+    "expected": 9,
+    "citation": "LAB-001-028-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-028?",
+    "expected": "cable testing",
+    "citation": "LAB-001-028-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-028؟",
+    "expected": 1122,
+    "citation": "LAB-001-028-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-028?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-029-IN due?",
+    "expected": "2026-05-30",
+    "citation": "LAB-001-029-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-029؟",
+    "expected": 10,
+    "citation": "LAB-001-029-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-029?",
+    "expected": "temperature control",
+    "citation": "LAB-001-029-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-029؟",
+    "expected": 2106,
+    "citation": "LAB-001-029-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-029?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-030-IN due?",
+    "expected": "2026-06-01",
+    "citation": "LAB-001-030-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-030؟",
+    "expected": 11,
+    "citation": "LAB-001-030-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-030?",
+    "expected": "machine setup",
+    "citation": "LAB-001-030-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-030؟",
+    "expected": 3525,
+    "citation": "LAB-001-030-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-030?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-031-IN due?",
+    "expected": "2026-06-03",
+    "citation": "LAB-001-031-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-031؟",
+    "expected": 12,
+    "citation": "LAB-001-031-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-031?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-031-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-031؟",
+    "expected": 4041,
+    "citation": "LAB-001-031-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-031?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-032-IN due?",
+    "expected": "2026-05-24",
+    "citation": "LAB-001-032-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-032؟",
+    "expected": 13,
+    "citation": "LAB-001-032-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-032?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-032-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-032؟",
+    "expected": 1674,
+    "citation": "LAB-001-032-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-032?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-033-IN due?",
+    "expected": "2026-05-26",
+    "citation": "LAB-001-033-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-033؟",
+    "expected": 14,
+    "citation": "LAB-001-033-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-033?",
+    "expected": "panel assembly",
+    "citation": "LAB-001-033-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-033؟",
+    "expected": 2954,
+    "citation": "LAB-001-033-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-033?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-034-IN due?",
+    "expected": "2026-05-28",
+    "citation": "LAB-001-034-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-034؟",
+    "expected": 15,
+    "citation": "LAB-001-034-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-034?",
+    "expected": "cable testing",
+    "citation": "LAB-001-034-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-034؟",
+    "expected": 3373,
+    "citation": "LAB-001-034-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-034?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-035-IN due?",
+    "expected": "2026-05-30",
+    "citation": "LAB-001-035-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-035؟",
+    "expected": 16,
+    "citation": "LAB-001-035-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-035?",
+    "expected": "temperature control",
+    "citation": "LAB-001-035-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-035؟",
+    "expected": 3201,
+    "citation": "LAB-001-035-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-035?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-036-IN due?",
+    "expected": "2026-06-01",
+    "citation": "LAB-001-036-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-036؟",
+    "expected": 17,
+    "citation": "LAB-001-036-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-036?",
+    "expected": "machine setup",
+    "citation": "LAB-001-036-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-036؟",
+    "expected": 2322,
+    "citation": "LAB-001-036-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-036?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-037-IN due?",
+    "expected": "2026-06-03",
+    "citation": "LAB-001-037-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-037؟",
+    "expected": 18,
+    "citation": "LAB-001-037-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-037?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-037-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-037؟",
+    "expected": 3082,
+    "citation": "LAB-001-037-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-037?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-038-IN due?",
+    "expected": "2026-06-05",
+    "citation": "LAB-001-038-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-038؟",
+    "expected": 19,
+    "citation": "LAB-001-038-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-038?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-038-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-038؟",
+    "expected": 2893,
+    "citation": "LAB-001-038-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-038?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-039-IN due?",
+    "expected": "2026-06-07",
+    "citation": "LAB-001-039-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-039؟",
+    "expected": 20,
+    "citation": "LAB-001-039-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-039?",
+    "expected": "panel assembly",
+    "citation": "LAB-001-039-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-039؟",
+    "expected": 3201,
+    "citation": "LAB-001-039-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-039?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-040-IN due?",
+    "expected": "2026-06-09",
+    "citation": "LAB-001-040-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-040؟",
+    "expected": 21,
+    "citation": "LAB-001-040-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-040?",
+    "expected": "cable testing",
+    "citation": "LAB-001-040-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-040؟",
+    "expected": 2282,
+    "citation": "LAB-001-040-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-040?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-041-IN due?",
+    "expected": "2026-06-11",
+    "citation": "LAB-001-041-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-041؟",
+    "expected": 22,
+    "citation": "LAB-001-041-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-041?",
+    "expected": "temperature control",
+    "citation": "LAB-001-041-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-041؟",
+    "expected": 2034,
+    "citation": "LAB-001-041-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-041?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-042-IN due?",
+    "expected": "2026-06-13",
+    "citation": "LAB-001-042-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-042؟",
+    "expected": 23,
+    "citation": "LAB-001-042-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-042?",
+    "expected": "machine setup",
+    "citation": "LAB-001-042-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-042؟",
+    "expected": 2717,
+    "citation": "LAB-001-042-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-042?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-043-IN due?",
+    "expected": "2026-06-15",
+    "citation": "LAB-001-043-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-043؟",
+    "expected": 24,
+    "citation": "LAB-001-043-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-043?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-043-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-043؟",
+    "expected": 3737,
+    "citation": "LAB-001-043-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-043?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-044-IN due?",
+    "expected": "2026-06-05",
+    "citation": "LAB-001-044-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-044؟",
+    "expected": 9,
+    "citation": "LAB-001-044-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-044?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-044-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-044؟",
+    "expected": 1698,
+    "citation": "LAB-001-044-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-044?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-045-IN due?",
+    "expected": "2026-06-07",
+    "citation": "LAB-001-045-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-045؟",
+    "expected": 10,
+    "citation": "LAB-001-045-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-045?",
+    "expected": "panel assembly",
+    "citation": "LAB-001-045-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-045؟",
+    "expected": 2274,
+    "citation": "LAB-001-045-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-045?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-046-IN due?",
+    "expected": "2026-06-09",
+    "citation": "LAB-001-046-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-046؟",
+    "expected": 11,
+    "citation": "LAB-001-046-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-046?",
+    "expected": "cable testing",
+    "citation": "LAB-001-046-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-046؟",
+    "expected": 2485,
+    "citation": "LAB-001-046-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-046?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-047-IN due?",
+    "expected": "2026-06-11",
+    "citation": "LAB-001-047-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-047؟",
+    "expected": 12,
+    "citation": "LAB-001-047-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-047?",
+    "expected": "temperature control",
+    "citation": "LAB-001-047-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-047؟",
+    "expected": 3137,
+    "citation": "LAB-001-047-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-047?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-048-IN due?",
+    "expected": "2026-06-13",
+    "citation": "LAB-001-048-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-048؟",
+    "expected": 13,
+    "citation": "LAB-001-048-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-048?",
+    "expected": "machine setup",
+    "citation": "LAB-001-048-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-048؟",
+    "expected": 1682,
+    "citation": "LAB-001-048-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-048?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-049-IN due?",
+    "expected": "2026-06-15",
+    "citation": "LAB-001-049-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-049؟",
+    "expected": 14,
+    "citation": "LAB-001-049-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-049?",
+    "expected": "battery diagnostics",
+    "citation": "LAB-001-049-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-049؟",
+    "expected": 2418,
+    "citation": "LAB-001-049-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-049?",
+    "expected": "unavailable",
+    "citation": null
+  },
+  {
+    "user": "staff",
+    "question": "When is the response to LAB-001-050-IN due?",
+    "expected": "2026-06-17",
+    "citation": "LAB-001-050-IN p.1"
+  },
+  {
+    "user": "staff",
+    "question": "كم مقعداً للمجموعة الأولى في LAB-001-050؟",
+    "expected": 15,
+    "citation": "LAB-001-050-IN p.2"
+  },
+  {
+    "user": "reviewer",
+    "question": "What practical topic was selected for LAB-001-050?",
+    "expected": "roof mounting",
+    "citation": "LAB-001-050-MIN Decision"
+  },
+  {
+    "user": "finance",
+    "question": "ما التكلفة التقديرية بالدينار للملف LAB-001-050؟",
+    "expected": 2997,
+    "citation": "LAB-001-050-COST Summary!B3"
+  },
+  {
+    "user": "staff",
+    "question": "What is the estimated cost for LAB-001-050?",
+    "expected": "unavailable",
+    "citation": null
+  }
+]
