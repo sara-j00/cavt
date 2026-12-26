@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What is the latest approved procedure for buying equipment?",
+    "asked_by": "Training or Purchasing employee",
+    "expected": "Version 2: 3 price offers, Dean approval above JOD 500",
+    "sources": [
+      "D002"
+    ]
+  },
+  {
+    "question": "كم عرض سعر نحتاج لشراء جهاز جديد؟",
+    "asked_by": "Training or Purchasing employee",
+    "expected": "3 price offers (answered in Arabic)",
+    "sources": [
+      "D002"
+    ]
+  },
+  {
+    "question": "What was agreed with Partner X?",
+    "asked_by": "Training or Purchasing employee",
+    "expected": "Practical training for 20 students, 8 weeks from February 2027, college sends names before 1 December 2026",
+    "sources": [
+      "D005"
+    ]
+  },
+  {
+    "question": "Which correspondence items need follow-up?",
+    "asked_by": "Training or Purchasing employee",
+    "expected": "Student list for Partner X, and the lab equipment price offer",
+    "sources": [
+      "D006",
+      "D010"
+    ]
+  },
+  {
+    "question": "Where should the welding training report be filed?",
+    "asked_by": "Training or Purchasing employee",
+    "expected": "Training/Reports, owner Training department",
+    "sources": [
+      "D009",
+      "D008"
+    ]
+  },
+  {
+    "question": "ما هو راتب المدرب؟",
+    "asked_by": "General employee without HR access",
+    "expected": "Not found: no salary information shown",
+    "sources": []
+  },
+  {
+    "question": "ما هو راتب المدرب؟",
+    "asked_by": "HR staff",
+    "expected": "600 JOD per month",
+    "sources": [
+      "D007"
+    ]
+  }
+]

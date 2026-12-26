@@ -2,3 +2,8 @@
 .venv/
 __pycache__/
 .env
+
+.openai.env
+.venv/
+vectors.npy
+filing_log.jsonl

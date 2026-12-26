@@ -1,0 +1,6 @@
+sentence-transformers
+pypdf
+python-docx
+openpyxl
+numpy
+openai

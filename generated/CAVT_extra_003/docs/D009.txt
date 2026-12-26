@@ -1,0 +1,5 @@
+Filing Guide
+- Training reports: folder Training/Reports, owner: Training department.
+- Meeting minutes: folder <Department>/Minutes, owner: that department.
+- Purchasing procedures: folder Purchasing/Procedures, owner: Purchasing department.
+- Salary documents: folder HR/Confidential, owner: HR department.
