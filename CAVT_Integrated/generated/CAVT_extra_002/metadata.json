@@ -1,0 +1,2752 @@
+[
+  {
+    "id": "LAB-002-001-IN",
+    "case_id": "LAB-002-001",
+    "date": "2026-07-28",
+    "path": "DIWAN/Incoming/LAB-002-001-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-001",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-001-MIN",
+    "case_id": "LAB-002-001",
+    "date": "2026-07-26",
+    "path": "Shared/Training/Minutes/LAB-002-001-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-001",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-001-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-001-COST",
+    "case_id": "LAB-002-001",
+    "date": "2026-07-26",
+    "path": "Shared/Finance/Restricted/LAB-002-001-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-001",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-001-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-002-IN",
+    "case_id": "LAB-002-002",
+    "date": "2026-07-29",
+    "path": "DIWAN/Incoming/LAB-002-002-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-002",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-002-MIN",
+    "case_id": "LAB-002-002",
+    "date": "2026-07-27",
+    "path": "Shared/Training/Minutes/LAB-002-002-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-002",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-002-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-002-COST",
+    "case_id": "LAB-002-002",
+    "date": "2026-07-27",
+    "path": "Shared/Finance/Restricted/LAB-002-002-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-002",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-002-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-003-IN",
+    "case_id": "LAB-002-003",
+    "date": "2026-07-30",
+    "path": "DIWAN/Incoming/LAB-002-003-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب تركيب الأنظمة الشمسية / LAB-002-003",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-003-MIN",
+    "case_id": "LAB-002-003",
+    "date": "2026-07-28",
+    "path": "Shared/Training/Minutes/LAB-002-003-MIN.docx",
+    "source": "Shared",
+    "title": "Solar installation minutes / LAB-002-003",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-003-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-003-COST",
+    "case_id": "LAB-002-003",
+    "date": "2026-07-28",
+    "path": "Shared/Finance/Restricted/LAB-002-003-COST.xlsx",
+    "source": "Shared",
+    "title": "Solar installation estimate / LAB-002-003",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-003-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-004-IN",
+    "case_id": "LAB-002-004",
+    "date": "2026-07-31",
+    "path": "DIWAN/Incoming/LAB-002-004-IN.pdf",
+    "source": "DIWAN",
+    "title": "Industrial wiring letter / LAB-002-004",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-004-MIN",
+    "case_id": "LAB-002-004",
+    "date": "2026-07-29",
+    "path": "Shared/Training/Minutes/LAB-002-004-MIN.docx",
+    "source": "Shared",
+    "title": "Industrial wiring minutes / LAB-002-004",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-004-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-004-COST",
+    "case_id": "LAB-002-004",
+    "date": "2026-07-29",
+    "path": "Shared/Finance/Restricted/LAB-002-004-COST.xlsx",
+    "source": "Shared",
+    "title": "Industrial wiring estimate / LAB-002-004",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-004-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-005-IN",
+    "case_id": "LAB-002-005",
+    "date": "2026-08-01",
+    "path": "DIWAN/Incoming/LAB-002-005-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب صيانة الشبكات / LAB-002-005",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-005-MIN",
+    "case_id": "LAB-002-005",
+    "date": "2026-07-30",
+    "path": "Shared/Training/Minutes/LAB-002-005-MIN.docx",
+    "source": "Shared",
+    "title": "Network maintenance minutes / LAB-002-005",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-005-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-005-COST",
+    "case_id": "LAB-002-005",
+    "date": "2026-07-30",
+    "path": "Shared/Finance/Restricted/LAB-002-005-COST.xlsx",
+    "source": "Shared",
+    "title": "Network maintenance estimate / LAB-002-005",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-005-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-006-IN",
+    "case_id": "LAB-002-006",
+    "date": "2026-08-02",
+    "path": "DIWAN/Incoming/LAB-002-006-IN.pdf",
+    "source": "DIWAN",
+    "title": "Refrigeration letter / LAB-002-006",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-006-MIN",
+    "case_id": "LAB-002-006",
+    "date": "2026-07-31",
+    "path": "Shared/Training/Minutes/LAB-002-006-MIN.docx",
+    "source": "Shared",
+    "title": "Refrigeration minutes / LAB-002-006",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-006-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-006-COST",
+    "case_id": "LAB-002-006",
+    "date": "2026-07-31",
+    "path": "Shared/Finance/Restricted/LAB-002-006-COST.xlsx",
+    "source": "Shared",
+    "title": "Refrigeration estimate / LAB-002-006",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-006-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-007-IN",
+    "case_id": "LAB-002-007",
+    "date": "2026-08-03",
+    "path": "DIWAN/Incoming/LAB-002-007-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-007",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-007-MIN",
+    "case_id": "LAB-002-007",
+    "date": "2026-08-01",
+    "path": "Shared/Training/Minutes/LAB-002-007-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-007",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-007-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-007-COST",
+    "case_id": "LAB-002-007",
+    "date": "2026-08-01",
+    "path": "Shared/Finance/Restricted/LAB-002-007-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-007",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-007-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-008-IN",
+    "case_id": "LAB-002-008",
+    "date": "2026-08-04",
+    "path": "DIWAN/Incoming/LAB-002-008-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-008",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-008-MIN",
+    "case_id": "LAB-002-008",
+    "date": "2026-08-02",
+    "path": "Shared/Training/Minutes/LAB-002-008-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-008",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-008-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-008-COST",
+    "case_id": "LAB-002-008",
+    "date": "2026-08-02",
+    "path": "Shared/Finance/Restricted/LAB-002-008-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-008",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-008-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-009-IN",
+    "case_id": "LAB-002-009",
+    "date": "2026-08-05",
+    "path": "DIWAN/Incoming/LAB-002-009-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب تركيب الأنظمة الشمسية / LAB-002-009",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-009-MIN",
+    "case_id": "LAB-002-009",
+    "date": "2026-08-03",
+    "path": "Shared/Training/Minutes/LAB-002-009-MIN.docx",
+    "source": "Shared",
+    "title": "Solar installation minutes / LAB-002-009",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-009-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-009-COST",
+    "case_id": "LAB-002-009",
+    "date": "2026-08-03",
+    "path": "Shared/Finance/Restricted/LAB-002-009-COST.xlsx",
+    "source": "Shared",
+    "title": "Solar installation estimate / LAB-002-009",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-009-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-010-IN",
+    "case_id": "LAB-002-010",
+    "date": "2026-08-06",
+    "path": "DIWAN/Incoming/LAB-002-010-IN.pdf",
+    "source": "DIWAN",
+    "title": "Industrial wiring letter / LAB-002-010",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-010-MIN",
+    "case_id": "LAB-002-010",
+    "date": "2026-08-04",
+    "path": "Shared/Training/Minutes/LAB-002-010-MIN.docx",
+    "source": "Shared",
+    "title": "Industrial wiring minutes / LAB-002-010",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-010-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-010-COST",
+    "case_id": "LAB-002-010",
+    "date": "2026-08-04",
+    "path": "Shared/Finance/Restricted/LAB-002-010-COST.xlsx",
+    "source": "Shared",
+    "title": "Industrial wiring estimate / LAB-002-010",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-010-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-011-IN",
+    "case_id": "LAB-002-011",
+    "date": "2026-08-07",
+    "path": "DIWAN/Incoming/LAB-002-011-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب صيانة الشبكات / LAB-002-011",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-011-MIN",
+    "case_id": "LAB-002-011",
+    "date": "2026-08-05",
+    "path": "Shared/Training/Minutes/LAB-002-011-MIN.docx",
+    "source": "Shared",
+    "title": "Network maintenance minutes / LAB-002-011",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-011-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-011-COST",
+    "case_id": "LAB-002-011",
+    "date": "2026-08-05",
+    "path": "Shared/Finance/Restricted/LAB-002-011-COST.xlsx",
+    "source": "Shared",
+    "title": "Network maintenance estimate / LAB-002-011",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-011-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-012-IN",
+    "case_id": "LAB-002-012",
+    "date": "2026-08-08",
+    "path": "DIWAN/Incoming/LAB-002-012-IN.pdf",
+    "source": "DIWAN",
+    "title": "Refrigeration letter / LAB-002-012",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-012-MIN",
+    "case_id": "LAB-002-012",
+    "date": "2026-08-06",
+    "path": "Shared/Training/Minutes/LAB-002-012-MIN.docx",
+    "source": "Shared",
+    "title": "Refrigeration minutes / LAB-002-012",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-012-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-012-COST",
+    "case_id": "LAB-002-012",
+    "date": "2026-08-06",
+    "path": "Shared/Finance/Restricted/LAB-002-012-COST.xlsx",
+    "source": "Shared",
+    "title": "Refrigeration estimate / LAB-002-012",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-012-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-013-IN",
+    "case_id": "LAB-002-013",
+    "date": "2026-08-09",
+    "path": "DIWAN/Incoming/LAB-002-013-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-013",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-013-MIN",
+    "case_id": "LAB-002-013",
+    "date": "2026-08-07",
+    "path": "Shared/Training/Minutes/LAB-002-013-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-013",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-013-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-013-COST",
+    "case_id": "LAB-002-013",
+    "date": "2026-08-07",
+    "path": "Shared/Finance/Restricted/LAB-002-013-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-013",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-013-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-014-IN",
+    "case_id": "LAB-002-014",
+    "date": "2026-08-10",
+    "path": "DIWAN/Incoming/LAB-002-014-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-014",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-014-MIN",
+    "case_id": "LAB-002-014",
+    "date": "2026-08-08",
+    "path": "Shared/Training/Minutes/LAB-002-014-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-014",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-014-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-014-COST",
+    "case_id": "LAB-002-014",
+    "date": "2026-08-08",
+    "path": "Shared/Finance/Restricted/LAB-002-014-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-014",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-014-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-015-IN",
+    "case_id": "LAB-002-015",
+    "date": "2026-08-11",
+    "path": "DIWAN/Incoming/LAB-002-015-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب تركيب الأنظمة الشمسية / LAB-002-015",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-015-MIN",
+    "case_id": "LAB-002-015",
+    "date": "2026-08-09",
+    "path": "Shared/Training/Minutes/LAB-002-015-MIN.docx",
+    "source": "Shared",
+    "title": "Solar installation minutes / LAB-002-015",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-015-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-015-COST",
+    "case_id": "LAB-002-015",
+    "date": "2026-08-09",
+    "path": "Shared/Finance/Restricted/LAB-002-015-COST.xlsx",
+    "source": "Shared",
+    "title": "Solar installation estimate / LAB-002-015",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-015-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-016-IN",
+    "case_id": "LAB-002-016",
+    "date": "2026-08-12",
+    "path": "DIWAN/Incoming/LAB-002-016-IN.pdf",
+    "source": "DIWAN",
+    "title": "Industrial wiring letter / LAB-002-016",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-016-MIN",
+    "case_id": "LAB-002-016",
+    "date": "2026-08-10",
+    "path": "Shared/Training/Minutes/LAB-002-016-MIN.docx",
+    "source": "Shared",
+    "title": "Industrial wiring minutes / LAB-002-016",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-016-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-016-COST",
+    "case_id": "LAB-002-016",
+    "date": "2026-08-10",
+    "path": "Shared/Finance/Restricted/LAB-002-016-COST.xlsx",
+    "source": "Shared",
+    "title": "Industrial wiring estimate / LAB-002-016",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-016-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-017-IN",
+    "case_id": "LAB-002-017",
+    "date": "2026-08-13",
+    "path": "DIWAN/Incoming/LAB-002-017-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب صيانة الشبكات / LAB-002-017",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-017-MIN",
+    "case_id": "LAB-002-017",
+    "date": "2026-08-11",
+    "path": "Shared/Training/Minutes/LAB-002-017-MIN.docx",
+    "source": "Shared",
+    "title": "Network maintenance minutes / LAB-002-017",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-017-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-017-COST",
+    "case_id": "LAB-002-017",
+    "date": "2026-08-11",
+    "path": "Shared/Finance/Restricted/LAB-002-017-COST.xlsx",
+    "source": "Shared",
+    "title": "Network maintenance estimate / LAB-002-017",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-017-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-018-IN",
+    "case_id": "LAB-002-018",
+    "date": "2026-08-14",
+    "path": "DIWAN/Incoming/LAB-002-018-IN.pdf",
+    "source": "DIWAN",
+    "title": "Refrigeration letter / LAB-002-018",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-018-MIN",
+    "case_id": "LAB-002-018",
+    "date": "2026-08-12",
+    "path": "Shared/Training/Minutes/LAB-002-018-MIN.docx",
+    "source": "Shared",
+    "title": "Refrigeration minutes / LAB-002-018",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-018-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-018-COST",
+    "case_id": "LAB-002-018",
+    "date": "2026-08-12",
+    "path": "Shared/Finance/Restricted/LAB-002-018-COST.xlsx",
+    "source": "Shared",
+    "title": "Refrigeration estimate / LAB-002-018",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-018-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-019-IN",
+    "case_id": "LAB-002-019",
+    "date": "2026-08-15",
+    "path": "DIWAN/Incoming/LAB-002-019-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-019",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-019-MIN",
+    "case_id": "LAB-002-019",
+    "date": "2026-08-13",
+    "path": "Shared/Training/Minutes/LAB-002-019-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-019",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-019-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-019-COST",
+    "case_id": "LAB-002-019",
+    "date": "2026-08-13",
+    "path": "Shared/Finance/Restricted/LAB-002-019-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-019",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-019-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-020-IN",
+    "case_id": "LAB-002-020",
+    "date": "2026-08-16",
+    "path": "DIWAN/Incoming/LAB-002-020-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-020",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-020-MIN",
+    "case_id": "LAB-002-020",
+    "date": "2026-08-14",
+    "path": "Shared/Training/Minutes/LAB-002-020-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-020",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-020-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-020-COST",
+    "case_id": "LAB-002-020",
+    "date": "2026-08-14",
+    "path": "Shared/Finance/Restricted/LAB-002-020-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-020",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-020-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-021-IN",
+    "case_id": "LAB-002-021",
+    "date": "2026-08-17",
+    "path": "DIWAN/Incoming/LAB-002-021-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب تركيب الأنظمة الشمسية / LAB-002-021",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-021-MIN",
+    "case_id": "LAB-002-021",
+    "date": "2026-08-15",
+    "path": "Shared/Training/Minutes/LAB-002-021-MIN.docx",
+    "source": "Shared",
+    "title": "Solar installation minutes / LAB-002-021",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-021-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-021-COST",
+    "case_id": "LAB-002-021",
+    "date": "2026-08-15",
+    "path": "Shared/Finance/Restricted/LAB-002-021-COST.xlsx",
+    "source": "Shared",
+    "title": "Solar installation estimate / LAB-002-021",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-021-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-022-IN",
+    "case_id": "LAB-002-022",
+    "date": "2026-08-18",
+    "path": "DIWAN/Incoming/LAB-002-022-IN.pdf",
+    "source": "DIWAN",
+    "title": "Industrial wiring letter / LAB-002-022",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-022-MIN",
+    "case_id": "LAB-002-022",
+    "date": "2026-08-16",
+    "path": "Shared/Training/Minutes/LAB-002-022-MIN.docx",
+    "source": "Shared",
+    "title": "Industrial wiring minutes / LAB-002-022",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-022-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-022-COST",
+    "case_id": "LAB-002-022",
+    "date": "2026-08-16",
+    "path": "Shared/Finance/Restricted/LAB-002-022-COST.xlsx",
+    "source": "Shared",
+    "title": "Industrial wiring estimate / LAB-002-022",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-022-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-023-IN",
+    "case_id": "LAB-002-023",
+    "date": "2026-08-19",
+    "path": "DIWAN/Incoming/LAB-002-023-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب صيانة الشبكات / LAB-002-023",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-023-MIN",
+    "case_id": "LAB-002-023",
+    "date": "2026-08-17",
+    "path": "Shared/Training/Minutes/LAB-002-023-MIN.docx",
+    "source": "Shared",
+    "title": "Network maintenance minutes / LAB-002-023",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-023-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-023-COST",
+    "case_id": "LAB-002-023",
+    "date": "2026-08-17",
+    "path": "Shared/Finance/Restricted/LAB-002-023-COST.xlsx",
+    "source": "Shared",
+    "title": "Network maintenance estimate / LAB-002-023",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-023-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-024-IN",
+    "case_id": "LAB-002-024",
+    "date": "2026-08-20",
+    "path": "DIWAN/Incoming/LAB-002-024-IN.pdf",
+    "source": "DIWAN",
+    "title": "Refrigeration letter / LAB-002-024",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-024-MIN",
+    "case_id": "LAB-002-024",
+    "date": "2026-08-18",
+    "path": "Shared/Training/Minutes/LAB-002-024-MIN.docx",
+    "source": "Shared",
+    "title": "Refrigeration minutes / LAB-002-024",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-024-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-024-COST",
+    "case_id": "LAB-002-024",
+    "date": "2026-08-18",
+    "path": "Shared/Finance/Restricted/LAB-002-024-COST.xlsx",
+    "source": "Shared",
+    "title": "Refrigeration estimate / LAB-002-024",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-024-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-025-IN",
+    "case_id": "LAB-002-025",
+    "date": "2026-08-21",
+    "path": "DIWAN/Incoming/LAB-002-025-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-025",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-025-MIN",
+    "case_id": "LAB-002-025",
+    "date": "2026-08-19",
+    "path": "Shared/Training/Minutes/LAB-002-025-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-025",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-025-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-025-COST",
+    "case_id": "LAB-002-025",
+    "date": "2026-08-19",
+    "path": "Shared/Finance/Restricted/LAB-002-025-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-025",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-025-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-026-IN",
+    "case_id": "LAB-002-026",
+    "date": "2026-08-22",
+    "path": "DIWAN/Incoming/LAB-002-026-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-026",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-026-MIN",
+    "case_id": "LAB-002-026",
+    "date": "2026-08-20",
+    "path": "Shared/Training/Minutes/LAB-002-026-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-026",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-026-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-026-COST",
+    "case_id": "LAB-002-026",
+    "date": "2026-08-20",
+    "path": "Shared/Finance/Restricted/LAB-002-026-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-026",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-026-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-027-IN",
+    "case_id": "LAB-002-027",
+    "date": "2026-08-23",
+    "path": "DIWAN/Incoming/LAB-002-027-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب تركيب الأنظمة الشمسية / LAB-002-027",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-027-MIN",
+    "case_id": "LAB-002-027",
+    "date": "2026-08-21",
+    "path": "Shared/Training/Minutes/LAB-002-027-MIN.docx",
+    "source": "Shared",
+    "title": "Solar installation minutes / LAB-002-027",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-027-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-027-COST",
+    "case_id": "LAB-002-027",
+    "date": "2026-08-21",
+    "path": "Shared/Finance/Restricted/LAB-002-027-COST.xlsx",
+    "source": "Shared",
+    "title": "Solar installation estimate / LAB-002-027",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-027-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-028-IN",
+    "case_id": "LAB-002-028",
+    "date": "2026-08-24",
+    "path": "DIWAN/Incoming/LAB-002-028-IN.pdf",
+    "source": "DIWAN",
+    "title": "Industrial wiring letter / LAB-002-028",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-028-MIN",
+    "case_id": "LAB-002-028",
+    "date": "2026-08-22",
+    "path": "Shared/Training/Minutes/LAB-002-028-MIN.docx",
+    "source": "Shared",
+    "title": "Industrial wiring minutes / LAB-002-028",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-028-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-028-COST",
+    "case_id": "LAB-002-028",
+    "date": "2026-08-22",
+    "path": "Shared/Finance/Restricted/LAB-002-028-COST.xlsx",
+    "source": "Shared",
+    "title": "Industrial wiring estimate / LAB-002-028",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-028-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-029-IN",
+    "case_id": "LAB-002-029",
+    "date": "2026-08-25",
+    "path": "DIWAN/Incoming/LAB-002-029-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب صيانة الشبكات / LAB-002-029",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-029-MIN",
+    "case_id": "LAB-002-029",
+    "date": "2026-08-23",
+    "path": "Shared/Training/Minutes/LAB-002-029-MIN.docx",
+    "source": "Shared",
+    "title": "Network maintenance minutes / LAB-002-029",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-029-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-029-COST",
+    "case_id": "LAB-002-029",
+    "date": "2026-08-23",
+    "path": "Shared/Finance/Restricted/LAB-002-029-COST.xlsx",
+    "source": "Shared",
+    "title": "Network maintenance estimate / LAB-002-029",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-029-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-030-IN",
+    "case_id": "LAB-002-030",
+    "date": "2026-08-26",
+    "path": "DIWAN/Incoming/LAB-002-030-IN.pdf",
+    "source": "DIWAN",
+    "title": "Refrigeration letter / LAB-002-030",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-030-MIN",
+    "case_id": "LAB-002-030",
+    "date": "2026-08-24",
+    "path": "Shared/Training/Minutes/LAB-002-030-MIN.docx",
+    "source": "Shared",
+    "title": "Refrigeration minutes / LAB-002-030",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-030-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-030-COST",
+    "case_id": "LAB-002-030",
+    "date": "2026-08-24",
+    "path": "Shared/Finance/Restricted/LAB-002-030-COST.xlsx",
+    "source": "Shared",
+    "title": "Refrigeration estimate / LAB-002-030",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-030-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-031-IN",
+    "case_id": "LAB-002-031",
+    "date": "2026-08-27",
+    "path": "DIWAN/Incoming/LAB-002-031-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-031",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-031-MIN",
+    "case_id": "LAB-002-031",
+    "date": "2026-08-25",
+    "path": "Shared/Training/Minutes/LAB-002-031-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-031",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-031-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-031-COST",
+    "case_id": "LAB-002-031",
+    "date": "2026-08-25",
+    "path": "Shared/Finance/Restricted/LAB-002-031-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-031",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-031-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-032-IN",
+    "case_id": "LAB-002-032",
+    "date": "2026-08-28",
+    "path": "DIWAN/Incoming/LAB-002-032-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-032",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-032-MIN",
+    "case_id": "LAB-002-032",
+    "date": "2026-08-26",
+    "path": "Shared/Training/Minutes/LAB-002-032-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-032",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-032-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-032-COST",
+    "case_id": "LAB-002-032",
+    "date": "2026-08-26",
+    "path": "Shared/Finance/Restricted/LAB-002-032-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-032",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-032-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-033-IN",
+    "case_id": "LAB-002-033",
+    "date": "2026-08-29",
+    "path": "DIWAN/Incoming/LAB-002-033-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب تركيب الأنظمة الشمسية / LAB-002-033",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-033-MIN",
+    "case_id": "LAB-002-033",
+    "date": "2026-08-27",
+    "path": "Shared/Training/Minutes/LAB-002-033-MIN.docx",
+    "source": "Shared",
+    "title": "Solar installation minutes / LAB-002-033",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-033-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-033-COST",
+    "case_id": "LAB-002-033",
+    "date": "2026-08-27",
+    "path": "Shared/Finance/Restricted/LAB-002-033-COST.xlsx",
+    "source": "Shared",
+    "title": "Solar installation estimate / LAB-002-033",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-033-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-034-IN",
+    "case_id": "LAB-002-034",
+    "date": "2026-08-30",
+    "path": "DIWAN/Incoming/LAB-002-034-IN.pdf",
+    "source": "DIWAN",
+    "title": "Industrial wiring letter / LAB-002-034",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-034-MIN",
+    "case_id": "LAB-002-034",
+    "date": "2026-08-28",
+    "path": "Shared/Training/Minutes/LAB-002-034-MIN.docx",
+    "source": "Shared",
+    "title": "Industrial wiring minutes / LAB-002-034",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-034-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-034-COST",
+    "case_id": "LAB-002-034",
+    "date": "2026-08-28",
+    "path": "Shared/Finance/Restricted/LAB-002-034-COST.xlsx",
+    "source": "Shared",
+    "title": "Industrial wiring estimate / LAB-002-034",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-034-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-035-IN",
+    "case_id": "LAB-002-035",
+    "date": "2026-08-31",
+    "path": "DIWAN/Incoming/LAB-002-035-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب صيانة الشبكات / LAB-002-035",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-035-MIN",
+    "case_id": "LAB-002-035",
+    "date": "2026-08-29",
+    "path": "Shared/Training/Minutes/LAB-002-035-MIN.docx",
+    "source": "Shared",
+    "title": "Network maintenance minutes / LAB-002-035",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-035-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-035-COST",
+    "case_id": "LAB-002-035",
+    "date": "2026-08-29",
+    "path": "Shared/Finance/Restricted/LAB-002-035-COST.xlsx",
+    "source": "Shared",
+    "title": "Network maintenance estimate / LAB-002-035",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-035-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-036-IN",
+    "case_id": "LAB-002-036",
+    "date": "2026-09-01",
+    "path": "DIWAN/Incoming/LAB-002-036-IN.pdf",
+    "source": "DIWAN",
+    "title": "Refrigeration letter / LAB-002-036",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-036-MIN",
+    "case_id": "LAB-002-036",
+    "date": "2026-08-30",
+    "path": "Shared/Training/Minutes/LAB-002-036-MIN.docx",
+    "source": "Shared",
+    "title": "Refrigeration minutes / LAB-002-036",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-036-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-036-COST",
+    "case_id": "LAB-002-036",
+    "date": "2026-08-30",
+    "path": "Shared/Finance/Restricted/LAB-002-036-COST.xlsx",
+    "source": "Shared",
+    "title": "Refrigeration estimate / LAB-002-036",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-036-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-037-IN",
+    "case_id": "LAB-002-037",
+    "date": "2026-09-02",
+    "path": "DIWAN/Incoming/LAB-002-037-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-037",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-037-MIN",
+    "case_id": "LAB-002-037",
+    "date": "2026-08-31",
+    "path": "Shared/Training/Minutes/LAB-002-037-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-037",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-037-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-037-COST",
+    "case_id": "LAB-002-037",
+    "date": "2026-08-31",
+    "path": "Shared/Finance/Restricted/LAB-002-037-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-037",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-037-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-038-IN",
+    "case_id": "LAB-002-038",
+    "date": "2026-09-03",
+    "path": "DIWAN/Incoming/LAB-002-038-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-038",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-038-MIN",
+    "case_id": "LAB-002-038",
+    "date": "2026-09-01",
+    "path": "Shared/Training/Minutes/LAB-002-038-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-038",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-038-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-038-COST",
+    "case_id": "LAB-002-038",
+    "date": "2026-09-01",
+    "path": "Shared/Finance/Restricted/LAB-002-038-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-038",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-038-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-039-IN",
+    "case_id": "LAB-002-039",
+    "date": "2026-09-04",
+    "path": "DIWAN/Incoming/LAB-002-039-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب تركيب الأنظمة الشمسية / LAB-002-039",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-039-MIN",
+    "case_id": "LAB-002-039",
+    "date": "2026-09-02",
+    "path": "Shared/Training/Minutes/LAB-002-039-MIN.docx",
+    "source": "Shared",
+    "title": "Solar installation minutes / LAB-002-039",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-039-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-039-COST",
+    "case_id": "LAB-002-039",
+    "date": "2026-09-02",
+    "path": "Shared/Finance/Restricted/LAB-002-039-COST.xlsx",
+    "source": "Shared",
+    "title": "Solar installation estimate / LAB-002-039",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-039-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-040-IN",
+    "case_id": "LAB-002-040",
+    "date": "2026-09-05",
+    "path": "DIWAN/Incoming/LAB-002-040-IN.pdf",
+    "source": "DIWAN",
+    "title": "Industrial wiring letter / LAB-002-040",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-040-MIN",
+    "case_id": "LAB-002-040",
+    "date": "2026-09-03",
+    "path": "Shared/Training/Minutes/LAB-002-040-MIN.docx",
+    "source": "Shared",
+    "title": "Industrial wiring minutes / LAB-002-040",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-040-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-040-COST",
+    "case_id": "LAB-002-040",
+    "date": "2026-09-03",
+    "path": "Shared/Finance/Restricted/LAB-002-040-COST.xlsx",
+    "source": "Shared",
+    "title": "Industrial wiring estimate / LAB-002-040",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-040-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-041-IN",
+    "case_id": "LAB-002-041",
+    "date": "2026-09-06",
+    "path": "DIWAN/Incoming/LAB-002-041-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب صيانة الشبكات / LAB-002-041",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-041-MIN",
+    "case_id": "LAB-002-041",
+    "date": "2026-09-04",
+    "path": "Shared/Training/Minutes/LAB-002-041-MIN.docx",
+    "source": "Shared",
+    "title": "Network maintenance minutes / LAB-002-041",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-041-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-041-COST",
+    "case_id": "LAB-002-041",
+    "date": "2026-09-04",
+    "path": "Shared/Finance/Restricted/LAB-002-041-COST.xlsx",
+    "source": "Shared",
+    "title": "Network maintenance estimate / LAB-002-041",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-041-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-042-IN",
+    "case_id": "LAB-002-042",
+    "date": "2026-09-07",
+    "path": "DIWAN/Incoming/LAB-002-042-IN.pdf",
+    "source": "DIWAN",
+    "title": "Refrigeration letter / LAB-002-042",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-042-MIN",
+    "case_id": "LAB-002-042",
+    "date": "2026-09-05",
+    "path": "Shared/Training/Minutes/LAB-002-042-MIN.docx",
+    "source": "Shared",
+    "title": "Refrigeration minutes / LAB-002-042",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-042-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-042-COST",
+    "case_id": "LAB-002-042",
+    "date": "2026-09-05",
+    "path": "Shared/Finance/Restricted/LAB-002-042-COST.xlsx",
+    "source": "Shared",
+    "title": "Refrigeration estimate / LAB-002-042",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-042-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-043-IN",
+    "case_id": "LAB-002-043",
+    "date": "2026-09-08",
+    "path": "DIWAN/Incoming/LAB-002-043-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-043",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-043-MIN",
+    "case_id": "LAB-002-043",
+    "date": "2026-09-06",
+    "path": "Shared/Training/Minutes/LAB-002-043-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-043",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-043-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-043-COST",
+    "case_id": "LAB-002-043",
+    "date": "2026-09-06",
+    "path": "Shared/Finance/Restricted/LAB-002-043-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-043",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-043-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-044-IN",
+    "case_id": "LAB-002-044",
+    "date": "2026-09-09",
+    "path": "DIWAN/Incoming/LAB-002-044-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-044",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-044-MIN",
+    "case_id": "LAB-002-044",
+    "date": "2026-09-07",
+    "path": "Shared/Training/Minutes/LAB-002-044-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-044",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-044-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-044-COST",
+    "case_id": "LAB-002-044",
+    "date": "2026-09-07",
+    "path": "Shared/Finance/Restricted/LAB-002-044-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-044",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-044-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-045-IN",
+    "case_id": "LAB-002-045",
+    "date": "2026-09-10",
+    "path": "DIWAN/Incoming/LAB-002-045-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب تركيب الأنظمة الشمسية / LAB-002-045",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-045-MIN",
+    "case_id": "LAB-002-045",
+    "date": "2026-09-08",
+    "path": "Shared/Training/Minutes/LAB-002-045-MIN.docx",
+    "source": "Shared",
+    "title": "Solar installation minutes / LAB-002-045",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-045-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-045-COST",
+    "case_id": "LAB-002-045",
+    "date": "2026-09-08",
+    "path": "Shared/Finance/Restricted/LAB-002-045-COST.xlsx",
+    "source": "Shared",
+    "title": "Solar installation estimate / LAB-002-045",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-045-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-046-IN",
+    "case_id": "LAB-002-046",
+    "date": "2026-09-11",
+    "path": "DIWAN/Incoming/LAB-002-046-IN.pdf",
+    "source": "DIWAN",
+    "title": "Industrial wiring letter / LAB-002-046",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-046-MIN",
+    "case_id": "LAB-002-046",
+    "date": "2026-09-09",
+    "path": "Shared/Training/Minutes/LAB-002-046-MIN.docx",
+    "source": "Shared",
+    "title": "Industrial wiring minutes / LAB-002-046",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-046-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-046-COST",
+    "case_id": "LAB-002-046",
+    "date": "2026-09-09",
+    "path": "Shared/Finance/Restricted/LAB-002-046-COST.xlsx",
+    "source": "Shared",
+    "title": "Industrial wiring estimate / LAB-002-046",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-046-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-047-IN",
+    "case_id": "LAB-002-047",
+    "date": "2026-09-12",
+    "path": "DIWAN/Incoming/LAB-002-047-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب صيانة الشبكات / LAB-002-047",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-047-MIN",
+    "case_id": "LAB-002-047",
+    "date": "2026-09-10",
+    "path": "Shared/Training/Minutes/LAB-002-047-MIN.docx",
+    "source": "Shared",
+    "title": "Network maintenance minutes / LAB-002-047",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-047-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-047-COST",
+    "case_id": "LAB-002-047",
+    "date": "2026-09-10",
+    "path": "Shared/Finance/Restricted/LAB-002-047-COST.xlsx",
+    "source": "Shared",
+    "title": "Network maintenance estimate / LAB-002-047",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-047-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-048-IN",
+    "case_id": "LAB-002-048",
+    "date": "2026-09-13",
+    "path": "DIWAN/Incoming/LAB-002-048-IN.pdf",
+    "source": "DIWAN",
+    "title": "Refrigeration letter / LAB-002-048",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-048-MIN",
+    "case_id": "LAB-002-048",
+    "date": "2026-09-11",
+    "path": "Shared/Training/Minutes/LAB-002-048-MIN.docx",
+    "source": "Shared",
+    "title": "Refrigeration minutes / LAB-002-048",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-048-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-048-COST",
+    "case_id": "LAB-002-048",
+    "date": "2026-09-11",
+    "path": "Shared/Finance/Restricted/LAB-002-048-COST.xlsx",
+    "source": "Shared",
+    "title": "Refrigeration estimate / LAB-002-048",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-048-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-049-IN",
+    "case_id": "LAB-002-049",
+    "date": "2026-09-14",
+    "path": "DIWAN/Incoming/LAB-002-049-IN.pdf",
+    "source": "DIWAN",
+    "title": "كتاب التصنيع الرقمي / LAB-002-049",
+    "type": "letter",
+    "language": "ar",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-049-MIN",
+    "case_id": "LAB-002-049",
+    "date": "2026-09-12",
+    "path": "Shared/Training/Minutes/LAB-002-049-MIN.docx",
+    "source": "Shared",
+    "title": "Digital manufacturing minutes / LAB-002-049",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-049-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-049-COST",
+    "case_id": "LAB-002-049",
+    "date": "2026-09-12",
+    "path": "Shared/Finance/Restricted/LAB-002-049-COST.xlsx",
+    "source": "Shared",
+    "title": "Digital manufacturing estimate / LAB-002-049",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-049-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-050-IN",
+    "case_id": "LAB-002-050",
+    "date": "2026-09-15",
+    "path": "DIWAN/Incoming/LAB-002-050-IN.pdf",
+    "source": "DIWAN",
+    "title": "Electric vehicles letter / LAB-002-050",
+    "type": "letter",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-050-MIN",
+    "case_id": "LAB-002-050",
+    "date": "2026-09-13",
+    "path": "Shared/Training/Minutes/LAB-002-050-MIN.docx",
+    "source": "Shared",
+    "title": "Electric vehicles minutes / LAB-002-050",
+    "type": "minutes",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "approved",
+    "parent_id": "LAB-002-050-IN",
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "LAB-002-050-COST",
+    "case_id": "LAB-002-050",
+    "date": "2026-09-13",
+    "path": "Shared/Finance/Restricted/LAB-002-050-COST.xlsx",
+    "source": "Shared",
+    "title": "Electric vehicles estimate / LAB-002-050",
+    "type": "estimate",
+    "language": "en",
+    "quality": "digital",
+    "version": 1,
+    "status": "draft",
+    "parent_id": "LAB-002-050-IN",
+    "allowed_roles": [
+      "finance"
+    ]
+  }
+]

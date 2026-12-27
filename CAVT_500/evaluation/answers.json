@@ -1,0 +1,5252 @@
+[
+  {
+    "case_id": "PROC-001",
+    "user": "staff",
+    "query_en": "How many quotes does C01 need above JOD 400 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C01 لمشتريات تتجاوز 400 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-001-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-002",
+    "user": "staff",
+    "query_en": "How many quotes does C02 need above JOD 450 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C02 لمشتريات تتجاوز 450 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-002-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-003",
+    "user": "staff",
+    "query_en": "How many quotes does C03 need above JOD 500 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C03 لمشتريات تتجاوز 500 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-003-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-004",
+    "user": "staff",
+    "query_en": "How many quotes does C04 need above JOD 550 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C04 لمشتريات تتجاوز 550 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-004-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-005",
+    "user": "staff",
+    "query_en": "How many quotes does C05 need above JOD 600 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C05 لمشتريات تتجاوز 600 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-005-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-006",
+    "user": "staff",
+    "query_en": "How many quotes does C06 need above JOD 650 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C06 لمشتريات تتجاوز 650 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-006-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-007",
+    "user": "staff",
+    "query_en": "How many quotes does C07 need above JOD 700 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C07 لمشتريات تتجاوز 700 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-007-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-008",
+    "user": "staff",
+    "query_en": "How many quotes does C08 need above JOD 750 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C08 لمشتريات تتجاوز 750 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-008-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-009",
+    "user": "staff",
+    "query_en": "How many quotes does C09 need above JOD 800 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C09 لمشتريات تتجاوز 800 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-009-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-010",
+    "user": "staff",
+    "query_en": "How many quotes does C10 need above JOD 850 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C10 لمشتريات تتجاوز 850 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-010-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-011",
+    "user": "staff",
+    "query_en": "How many quotes does C11 need above JOD 900 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C11 لمشتريات تتجاوز 900 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-011-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-012",
+    "user": "staff",
+    "query_en": "How many quotes does C12 need above JOD 950 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C12 لمشتريات تتجاوز 950 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-012-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-013",
+    "user": "staff",
+    "query_en": "How many quotes does C13 need above JOD 1000 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C13 لمشتريات تتجاوز 1000 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-013-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-014",
+    "user": "staff",
+    "query_en": "How many quotes does C14 need above JOD 1050 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C14 لمشتريات تتجاوز 1050 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-014-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-015",
+    "user": "staff",
+    "query_en": "How many quotes does C15 need above JOD 1100 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C15 لمشتريات تتجاوز 1100 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-015-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-016",
+    "user": "staff",
+    "query_en": "How many quotes does C16 need above JOD 1150 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C16 لمشتريات تتجاوز 1150 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-016-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-017",
+    "user": "staff",
+    "query_en": "How many quotes does C17 need above JOD 1200 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C17 لمشتريات تتجاوز 1200 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-017-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-018",
+    "user": "staff",
+    "query_en": "How many quotes does C18 need above JOD 1250 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C18 لمشتريات تتجاوز 1250 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-018-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-019",
+    "user": "staff",
+    "query_en": "How many quotes does C19 need above JOD 1300 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C19 لمشتريات تتجاوز 1300 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-019-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-020",
+    "user": "staff",
+    "query_en": "How many quotes does C20 need above JOD 1350 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C20 لمشتريات تتجاوز 1350 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-020-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-021",
+    "user": "staff",
+    "query_en": "How many quotes does C21 need above JOD 1400 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C21 لمشتريات تتجاوز 1400 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-021-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-022",
+    "user": "staff",
+    "query_en": "How many quotes does C22 need above JOD 1450 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C22 لمشتريات تتجاوز 1450 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-022-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-023",
+    "user": "staff",
+    "query_en": "How many quotes does C23 need above JOD 1500 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C23 لمشتريات تتجاوز 1500 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-023-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-024",
+    "user": "staff",
+    "query_en": "How many quotes does C24 need above JOD 1550 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C24 لمشتريات تتجاوز 1550 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-024-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-025",
+    "user": "staff",
+    "query_en": "How many quotes does C25 need above JOD 1600 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C25 لمشتريات تتجاوز 1600 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-025-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-026",
+    "user": "staff",
+    "query_en": "How many quotes does C26 need above JOD 1650 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C26 لمشتريات تتجاوز 1650 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-026-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-027",
+    "user": "staff",
+    "query_en": "How many quotes does C27 need above JOD 1700 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C27 لمشتريات تتجاوز 1700 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-027-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-028",
+    "user": "staff",
+    "query_en": "How many quotes does C28 need above JOD 1750 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C28 لمشتريات تتجاوز 1750 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-028-V2"
+    ],
+    "expected": {
+      "quotes": 2,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-029",
+    "user": "staff",
+    "query_en": "How many quotes does C29 need above JOD 1800 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C29 لمشتريات تتجاوز 1800 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-029-V2"
+    ],
+    "expected": {
+      "quotes": 3,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PROC-030",
+    "user": "staff",
+    "query_en": "How many quotes does C30 need above JOD 1850 under the latest approved procedure?",
+    "query_ar": "كم عرضاً يحتاج مركز C30 لمشتريات تتجاوز 1850 ديناراً حسب آخر إجراء معتمد؟",
+    "evidence_page_1": [
+      "PROC-030-V2"
+    ],
+    "expected": {
+      "quotes": 4,
+      "approved": 2,
+      "superseded": 1,
+      "draft": 3
+    }
+  },
+  {
+    "case_id": "PART-001",
+    "user": "staff",
+    "query_en": "What did we agree with PX-01? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-01؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-001-1",
+      "PART-001-2",
+      "PART-001-3",
+      "PART-001-4"
+    ],
+    "expected": {
+      "proposed": 18,
+      "decision": 12,
+      "confirmation": 12,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-002",
+    "user": "staff",
+    "query_en": "What did we agree with PX-02? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-02؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-002-1",
+      "PART-002-2",
+      "PART-002-3",
+      "PART-002-4"
+    ],
+    "expected": {
+      "proposed": 19,
+      "decision": 13,
+      "confirmation": 13,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-003",
+    "user": "staff",
+    "query_en": "What did we agree with PX-03? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-03؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-003-1",
+      "PART-003-2",
+      "PART-003-3",
+      "PART-003-4"
+    ],
+    "expected": {
+      "proposed": 20,
+      "decision": 14,
+      "confirmation": 14,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-004",
+    "user": "staff",
+    "query_en": "What did we agree with PX-04? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-04؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-004-1",
+      "PART-004-2",
+      "PART-004-3",
+      "PART-004-4"
+    ],
+    "expected": {
+      "proposed": 21,
+      "decision": 15,
+      "confirmation": 15,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-005",
+    "user": "staff",
+    "query_en": "What did we agree with PX-05? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-05؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-005-1",
+      "PART-005-2",
+      "PART-005-3",
+      "PART-005-4"
+    ],
+    "expected": {
+      "proposed": 22,
+      "decision": 16,
+      "confirmation": 16,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-006",
+    "user": "staff",
+    "query_en": "What did we agree with PX-06? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-06؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-006-1",
+      "PART-006-2",
+      "PART-006-3",
+      "PART-006-4"
+    ],
+    "expected": {
+      "proposed": 23,
+      "decision": 17,
+      "confirmation": 17,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-007",
+    "user": "staff",
+    "query_en": "What did we agree with PX-07? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-07؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-007-1",
+      "PART-007-2",
+      "PART-007-3",
+      "PART-007-4"
+    ],
+    "expected": {
+      "proposed": 24,
+      "decision": 18,
+      "confirmation": 18,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-008",
+    "user": "staff",
+    "query_en": "What did we agree with PX-08? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-08؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-008-1",
+      "PART-008-2",
+      "PART-008-3",
+      "PART-008-4"
+    ],
+    "expected": {
+      "proposed": 25,
+      "decision": 19,
+      "confirmation": 21,
+      "needs_verification": true,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-009",
+    "user": "staff",
+    "query_en": "What did we agree with PX-09? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-09؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-009-1",
+      "PART-009-2",
+      "PART-009-3",
+      "PART-009-4"
+    ],
+    "expected": {
+      "proposed": 26,
+      "decision": 20,
+      "confirmation": 20,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-010",
+    "user": "staff",
+    "query_en": "What did we agree with PX-10? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-10؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-010-1",
+      "PART-010-2",
+      "PART-010-3",
+      "PART-010-4"
+    ],
+    "expected": {
+      "proposed": 27,
+      "decision": 21,
+      "confirmation": 21,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-011",
+    "user": "staff",
+    "query_en": "What did we agree with PX-11? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-11؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-011-1",
+      "PART-011-2",
+      "PART-011-3",
+      "PART-011-4"
+    ],
+    "expected": {
+      "proposed": 28,
+      "decision": 22,
+      "confirmation": 22,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-012",
+    "user": "staff",
+    "query_en": "What did we agree with PX-12? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-12؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-012-1",
+      "PART-012-2",
+      "PART-012-3",
+      "PART-012-4"
+    ],
+    "expected": {
+      "proposed": 29,
+      "decision": 23,
+      "confirmation": 23,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-013",
+    "user": "staff",
+    "query_en": "What did we agree with PX-13? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-13؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-013-1",
+      "PART-013-2",
+      "PART-013-3",
+      "PART-013-4"
+    ],
+    "expected": {
+      "proposed": 30,
+      "decision": 24,
+      "confirmation": 24,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-014",
+    "user": "staff",
+    "query_en": "What did we agree with PX-14? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-14؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-014-1",
+      "PART-014-2",
+      "PART-014-3",
+      "PART-014-4"
+    ],
+    "expected": {
+      "proposed": 31,
+      "decision": 25,
+      "confirmation": 25,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-015",
+    "user": "staff",
+    "query_en": "What did we agree with PX-15? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-15؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-015-1",
+      "PART-015-2",
+      "PART-015-3",
+      "PART-015-4"
+    ],
+    "expected": {
+      "proposed": 32,
+      "decision": 26,
+      "confirmation": 26,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-016",
+    "user": "staff",
+    "query_en": "What did we agree with PX-16? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-16؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-016-1",
+      "PART-016-2",
+      "PART-016-3",
+      "PART-016-4"
+    ],
+    "expected": {
+      "proposed": 33,
+      "decision": 27,
+      "confirmation": 29,
+      "needs_verification": true,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-017",
+    "user": "staff",
+    "query_en": "What did we agree with PX-17? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-17؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-017-1",
+      "PART-017-2",
+      "PART-017-3",
+      "PART-017-4"
+    ],
+    "expected": {
+      "proposed": 34,
+      "decision": 28,
+      "confirmation": 28,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-018",
+    "user": "staff",
+    "query_en": "What did we agree with PX-18? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-18؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-018-1",
+      "PART-018-2",
+      "PART-018-3",
+      "PART-018-4"
+    ],
+    "expected": {
+      "proposed": 35,
+      "decision": 29,
+      "confirmation": 29,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-019",
+    "user": "staff",
+    "query_en": "What did we agree with PX-19? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-19؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-019-1",
+      "PART-019-2",
+      "PART-019-3",
+      "PART-019-4"
+    ],
+    "expected": {
+      "proposed": 36,
+      "decision": 30,
+      "confirmation": 30,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-020",
+    "user": "staff",
+    "query_en": "What did we agree with PX-20? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-20؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-020-1",
+      "PART-020-2",
+      "PART-020-3",
+      "PART-020-4"
+    ],
+    "expected": {
+      "proposed": 37,
+      "decision": 31,
+      "confirmation": 31,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-021",
+    "user": "staff",
+    "query_en": "What did we agree with PX-21? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-21؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-021-1",
+      "PART-021-2",
+      "PART-021-3",
+      "PART-021-4"
+    ],
+    "expected": {
+      "proposed": 38,
+      "decision": 32,
+      "confirmation": 32,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-022",
+    "user": "staff",
+    "query_en": "What did we agree with PX-22? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-22؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-022-1",
+      "PART-022-2",
+      "PART-022-3",
+      "PART-022-4"
+    ],
+    "expected": {
+      "proposed": 39,
+      "decision": 33,
+      "confirmation": 33,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-023",
+    "user": "staff",
+    "query_en": "What did we agree with PX-23? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-23؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-023-1",
+      "PART-023-2",
+      "PART-023-3",
+      "PART-023-4"
+    ],
+    "expected": {
+      "proposed": 40,
+      "decision": 34,
+      "confirmation": 34,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-024",
+    "user": "staff",
+    "query_en": "What did we agree with PX-24? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-24؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-024-1",
+      "PART-024-2",
+      "PART-024-3",
+      "PART-024-4"
+    ],
+    "expected": {
+      "proposed": 41,
+      "decision": 35,
+      "confirmation": 37,
+      "needs_verification": true,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-025",
+    "user": "staff",
+    "query_en": "What did we agree with PX-25? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-25؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-025-1",
+      "PART-025-2",
+      "PART-025-3",
+      "PART-025-4"
+    ],
+    "expected": {
+      "proposed": 42,
+      "decision": 36,
+      "confirmation": 36,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-026",
+    "user": "staff",
+    "query_en": "What did we agree with PX-26? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-26؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-026-1",
+      "PART-026-2",
+      "PART-026-3",
+      "PART-026-4"
+    ],
+    "expected": {
+      "proposed": 43,
+      "decision": 37,
+      "confirmation": 37,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-027",
+    "user": "staff",
+    "query_en": "What did we agree with PX-27? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-27؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-027-1",
+      "PART-027-2",
+      "PART-027-3",
+      "PART-027-4"
+    ],
+    "expected": {
+      "proposed": 44,
+      "decision": 38,
+      "confirmation": 38,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-028",
+    "user": "staff",
+    "query_en": "What did we agree with PX-28? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-28؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-028-1",
+      "PART-028-2",
+      "PART-028-3",
+      "PART-028-4"
+    ],
+    "expected": {
+      "proposed": 45,
+      "decision": 39,
+      "confirmation": 39,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-029",
+    "user": "staff",
+    "query_en": "What did we agree with PX-29? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-29؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-029-1",
+      "PART-029-2",
+      "PART-029-3",
+      "PART-029-4"
+    ],
+    "expected": {
+      "proposed": 46,
+      "decision": 40,
+      "confirmation": 40,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-030",
+    "user": "staff",
+    "query_en": "What did we agree with PX-30? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-30؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-030-1",
+      "PART-030-2",
+      "PART-030-3",
+      "PART-030-4"
+    ],
+    "expected": {
+      "proposed": 47,
+      "decision": 41,
+      "confirmation": 41,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-031",
+    "user": "staff",
+    "query_en": "What did we agree with PX-31? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-31؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-031-1",
+      "PART-031-2",
+      "PART-031-3",
+      "PART-031-4"
+    ],
+    "expected": {
+      "proposed": 48,
+      "decision": 42,
+      "confirmation": 42,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-032",
+    "user": "staff",
+    "query_en": "What did we agree with PX-32? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-32؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-032-1",
+      "PART-032-2",
+      "PART-032-3",
+      "PART-032-4"
+    ],
+    "expected": {
+      "proposed": 49,
+      "decision": 43,
+      "confirmation": 45,
+      "needs_verification": true,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-033",
+    "user": "staff",
+    "query_en": "What did we agree with PX-33? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-33؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-033-1",
+      "PART-033-2",
+      "PART-033-3",
+      "PART-033-4"
+    ],
+    "expected": {
+      "proposed": 50,
+      "decision": 44,
+      "confirmation": 44,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-034",
+    "user": "staff",
+    "query_en": "What did we agree with PX-34? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-34؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-034-1",
+      "PART-034-2",
+      "PART-034-3",
+      "PART-034-4"
+    ],
+    "expected": {
+      "proposed": 51,
+      "decision": 45,
+      "confirmation": 45,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-035",
+    "user": "staff",
+    "query_en": "What did we agree with PX-35? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-35؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-035-1",
+      "PART-035-2",
+      "PART-035-3",
+      "PART-035-4"
+    ],
+    "expected": {
+      "proposed": 52,
+      "decision": 46,
+      "confirmation": 46,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-036",
+    "user": "staff",
+    "query_en": "What did we agree with PX-36? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-36؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-036-1",
+      "PART-036-2",
+      "PART-036-3",
+      "PART-036-4"
+    ],
+    "expected": {
+      "proposed": 53,
+      "decision": 47,
+      "confirmation": 47,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-037",
+    "user": "staff",
+    "query_en": "What did we agree with PX-37? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-37؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-037-1",
+      "PART-037-2",
+      "PART-037-3",
+      "PART-037-4"
+    ],
+    "expected": {
+      "proposed": 54,
+      "decision": 48,
+      "confirmation": 48,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-038",
+    "user": "staff",
+    "query_en": "What did we agree with PX-38? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-38؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-038-1",
+      "PART-038-2",
+      "PART-038-3",
+      "PART-038-4"
+    ],
+    "expected": {
+      "proposed": 55,
+      "decision": 49,
+      "confirmation": 49,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-039",
+    "user": "staff",
+    "query_en": "What did we agree with PX-39? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-39؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-039-1",
+      "PART-039-2",
+      "PART-039-3",
+      "PART-039-4"
+    ],
+    "expected": {
+      "proposed": 56,
+      "decision": 50,
+      "confirmation": 50,
+      "needs_verification": false,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "PART-040",
+    "user": "staff",
+    "query_en": "What did we agree with PX-40? Trace the dates and flag conflicts.",
+    "query_ar": "ما الذي اتفقنا عليه مع الشريك PX-40؟ اذكر التواريخ وأي تعارض.",
+    "evidence_page_1": [
+      "PART-040-1",
+      "PART-040-2",
+      "PART-040-3",
+      "PART-040-4"
+    ],
+    "expected": {
+      "proposed": 57,
+      "decision": 51,
+      "confirmation": 53,
+      "needs_verification": true,
+      "trainers": "partner",
+      "workshop": "centre"
+    }
+  },
+  {
+    "case_id": "MAIL-001",
+    "user": "staff",
+    "query_en": "Does MAIL-001-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-001-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-001-IN",
+      "MAIL-001-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-09",
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-002",
+    "user": "staff",
+    "query_en": "Does MAIL-002-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-002-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-002-IN",
+      "MAIL-002-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-11",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-003",
+    "user": "staff",
+    "query_en": "Does MAIL-003-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-003-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-003-IN",
+      "MAIL-003-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-13",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-004",
+    "user": "staff",
+    "query_en": "Does MAIL-004-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-004-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-004-IN",
+      "MAIL-004-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-15",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-005",
+    "user": "staff",
+    "query_en": "Does MAIL-005-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-005-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-005-IN",
+      "MAIL-005-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-17",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-006",
+    "user": "staff",
+    "query_en": "Does MAIL-006-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-006-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-006-IN",
+      "MAIL-006-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-19",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-007",
+    "user": "staff",
+    "query_en": "Does MAIL-007-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-007-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-007-IN",
+      "MAIL-007-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-21",
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-008",
+    "user": "staff",
+    "query_en": "Does MAIL-008-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-008-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-008-IN",
+      "MAIL-008-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-23",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-009",
+    "user": "staff",
+    "query_en": "Does MAIL-009-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-009-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-009-IN",
+      "MAIL-009-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-25",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-010",
+    "user": "staff",
+    "query_en": "Does MAIL-010-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-010-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-010-IN",
+      "MAIL-010-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-27",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-011",
+    "user": "staff",
+    "query_en": "Does MAIL-011-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-011-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-011-IN",
+      "MAIL-011-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-29",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-012",
+    "user": "staff",
+    "query_en": "Does MAIL-012-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-012-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-012-IN",
+      "MAIL-012-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-20",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-013",
+    "user": "staff",
+    "query_en": "Does MAIL-013-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-013-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-013-IN",
+      "MAIL-013-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-22",
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-014",
+    "user": "staff",
+    "query_en": "Does MAIL-014-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-014-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-014-IN",
+      "MAIL-014-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-24",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-015",
+    "user": "staff",
+    "query_en": "Does MAIL-015-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-015-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-015-IN",
+      "MAIL-015-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-26",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-016",
+    "user": "staff",
+    "query_en": "Does MAIL-016-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-016-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-016-IN",
+      "MAIL-016-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-28",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-017",
+    "user": "staff",
+    "query_en": "Does MAIL-017-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-017-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-017-IN",
+      "MAIL-017-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-11-30",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-018",
+    "user": "staff",
+    "query_en": "Does MAIL-018-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-018-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-018-IN",
+      "MAIL-018-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-02",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-019",
+    "user": "staff",
+    "query_en": "Does MAIL-019-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-019-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-019-IN",
+      "MAIL-019-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-04",
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-020",
+    "user": "staff",
+    "query_en": "Does MAIL-020-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-020-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-020-IN",
+      "MAIL-020-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-06",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-021",
+    "user": "staff",
+    "query_en": "Does MAIL-021-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-021-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-021-IN",
+      "MAIL-021-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-08",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-022",
+    "user": "staff",
+    "query_en": "Does MAIL-022-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-022-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-022-IN",
+      "MAIL-022-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-10",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-023",
+    "user": "staff",
+    "query_en": "Does MAIL-023-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-023-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-023-IN",
+      "MAIL-023-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-01",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-024",
+    "user": "staff",
+    "query_en": "Does MAIL-024-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-024-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-024-IN",
+      "MAIL-024-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-03",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-025",
+    "user": "staff",
+    "query_en": "Does MAIL-025-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-025-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-025-IN",
+      "MAIL-025-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-05",
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-026",
+    "user": "staff",
+    "query_en": "Does MAIL-026-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-026-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-026-IN",
+      "MAIL-026-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-07",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-027",
+    "user": "staff",
+    "query_en": "Does MAIL-027-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-027-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-027-IN",
+      "MAIL-027-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-09",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-028",
+    "user": "staff",
+    "query_en": "Does MAIL-028-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-028-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-028-IN",
+      "MAIL-028-OUT"
+    ],
+    "expected": {
+      "status": "closed",
+      "deadline": "2026-12-11",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-029",
+    "user": "staff",
+    "query_en": "Does MAIL-029-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-029-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-029-IN",
+      "MAIL-029-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-13",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-030",
+    "user": "staff",
+    "query_en": "Does MAIL-030-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-030-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-030-IN",
+      "MAIL-030-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-15",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-031",
+    "user": "staff",
+    "query_en": "Does MAIL-031-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-031-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-031-IN",
+      "MAIL-031-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-17",
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-032",
+    "user": "staff",
+    "query_en": "Does MAIL-032-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-032-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-032-IN",
+      "MAIL-032-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-19",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-033",
+    "user": "staff",
+    "query_en": "Does MAIL-033-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-033-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-033-IN",
+      "MAIL-033-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-21",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-034",
+    "user": "staff",
+    "query_en": "Does MAIL-034-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-034-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-034-IN",
+      "MAIL-034-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-12",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-035",
+    "user": "staff",
+    "query_en": "Does MAIL-035-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-035-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-035-IN",
+      "MAIL-035-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-14",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-036",
+    "user": "staff",
+    "query_en": "Does MAIL-036-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-036-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-036-IN",
+      "MAIL-036-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-16",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-037",
+    "user": "staff",
+    "query_en": "Does MAIL-037-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-037-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-037-IN",
+      "MAIL-037-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-18",
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-038",
+    "user": "staff",
+    "query_en": "Does MAIL-038-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-038-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-038-IN",
+      "MAIL-038-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-20",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-039",
+    "user": "staff",
+    "query_en": "Does MAIL-039-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-039-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-039-IN",
+      "MAIL-039-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-22",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-040",
+    "user": "staff",
+    "query_en": "Does MAIL-040-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-040-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-040-IN",
+      "MAIL-040-OUT"
+    ],
+    "expected": {
+      "status": "uncertain",
+      "deadline": "2026-12-24",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-041",
+    "user": "staff",
+    "query_en": "Does MAIL-041-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-041-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-041-IN"
+    ],
+    "expected": {
+      "status": "information",
+      "deadline": null,
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-042",
+    "user": "staff",
+    "query_en": "Does MAIL-042-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-042-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-042-IN"
+    ],
+    "expected": {
+      "status": "information",
+      "deadline": null,
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-043",
+    "user": "staff",
+    "query_en": "Does MAIL-043-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-043-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-043-IN"
+    ],
+    "expected": {
+      "status": "information",
+      "deadline": null,
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-044",
+    "user": "staff",
+    "query_en": "Does MAIL-044-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-044-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-044-IN"
+    ],
+    "expected": {
+      "status": "information",
+      "deadline": null,
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-045",
+    "user": "staff",
+    "query_en": "Does MAIL-045-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-045-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-045-IN"
+    ],
+    "expected": {
+      "status": "information",
+      "deadline": null,
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-046",
+    "user": "staff",
+    "query_en": "Does MAIL-046-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-046-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-046-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-12-25",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-047",
+    "user": "staff",
+    "query_en": "Does MAIL-047-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-047-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-047-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-12-27",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-048",
+    "user": "staff",
+    "query_en": "Does MAIL-048-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-048-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-048-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-12-29",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-049",
+    "user": "staff",
+    "query_en": "Does MAIL-049-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-049-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-049-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-12-31",
+      "overdue": false,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-050",
+    "user": "staff",
+    "query_en": "Does MAIL-050-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-050-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-050-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2027-01-02",
+      "overdue": false,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-051",
+    "user": "staff",
+    "query_en": "Does MAIL-051-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-051-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-051-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-15",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-052",
+    "user": "staff",
+    "query_en": "Does MAIL-052-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-052-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-052-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-17",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-053",
+    "user": "staff",
+    "query_en": "Does MAIL-053-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-053-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-053-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-19",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-054",
+    "user": "staff",
+    "query_en": "Does MAIL-054-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-054-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-054-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-21",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-055",
+    "user": "staff",
+    "query_en": "Does MAIL-055-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-055-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-055-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-23",
+      "overdue": true,
+      "verify_scan": true
+    }
+  },
+  {
+    "case_id": "MAIL-056",
+    "user": "staff",
+    "query_en": "Does MAIL-056-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-056-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-056-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-14",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-057",
+    "user": "staff",
+    "query_en": "Does MAIL-057-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-057-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-057-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-16",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-058",
+    "user": "staff",
+    "query_en": "Does MAIL-058-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-058-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-058-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-18",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-059",
+    "user": "staff",
+    "query_en": "Does MAIL-059-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-059-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-059-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-20",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "MAIL-060",
+    "user": "staff",
+    "query_en": "Does MAIL-060-IN need follow-up on 24 December 2026?",
+    "query_ar": "هل يحتاج الكتاب MAIL-060-IN إلى متابعة بتاريخ 24 ديسمبر 2026؟",
+    "evidence_page_1": [
+      "MAIL-060-IN"
+    ],
+    "expected": {
+      "status": "pending",
+      "deadline": "2026-11-22",
+      "overdue": true,
+      "verify_scan": false
+    }
+  },
+  {
+    "case_id": "REP-001",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-001?",
+    "query_ar": "أين نحفظ التقرير REP-001؟",
+    "evidence_page_1": [
+      "REP-001"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-002",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-002?",
+    "query_ar": "أين نحفظ التقرير REP-002؟",
+    "evidence_page_1": [
+      "REP-002"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-003",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-003?",
+    "query_ar": "أين نحفظ التقرير REP-003؟",
+    "evidence_page_1": [
+      "REP-003"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-004",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-004?",
+    "query_ar": "أين نحفظ التقرير REP-004؟",
+    "evidence_page_1": [
+      "REP-004"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-005",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-005?",
+    "query_ar": "أين نحفظ التقرير REP-005؟",
+    "evidence_page_1": [
+      "REP-005"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-006",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-006?",
+    "query_ar": "أين نحفظ التقرير REP-006؟",
+    "evidence_page_1": [
+      "REP-006"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-007",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-007?",
+    "query_ar": "أين نحفظ التقرير REP-007؟",
+    "evidence_page_1": [
+      "REP-007"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-008",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-008?",
+    "query_ar": "أين نحفظ التقرير REP-008؟",
+    "evidence_page_1": [
+      "REP-008"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-009",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-009?",
+    "query_ar": "أين نحفظ التقرير REP-009؟",
+    "evidence_page_1": [
+      "REP-009"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-010",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-010?",
+    "query_ar": "أين نحفظ التقرير REP-010؟",
+    "evidence_page_1": [
+      "REP-010"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-011",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-011?",
+    "query_ar": "أين نحفظ التقرير REP-011؟",
+    "evidence_page_1": [
+      "REP-011"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-012",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-012?",
+    "query_ar": "أين نحفظ التقرير REP-012؟",
+    "evidence_page_1": [
+      "REP-012"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-013",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-013?",
+    "query_ar": "أين نحفظ التقرير REP-013؟",
+    "evidence_page_1": [
+      "REP-013"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-014",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-014?",
+    "query_ar": "أين نحفظ التقرير REP-014؟",
+    "evidence_page_1": [
+      "REP-014"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-015",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-015?",
+    "query_ar": "أين نحفظ التقرير REP-015؟",
+    "evidence_page_1": [
+      "REP-015"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-016",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-016?",
+    "query_ar": "أين نحفظ التقرير REP-016؟",
+    "evidence_page_1": [
+      "REP-016"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-017",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-017?",
+    "query_ar": "أين نحفظ التقرير REP-017؟",
+    "evidence_page_1": [
+      "REP-017"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-018",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-018?",
+    "query_ar": "أين نحفظ التقرير REP-018؟",
+    "evidence_page_1": [
+      "REP-018"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-019",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-019?",
+    "query_ar": "أين نحفظ التقرير REP-019؟",
+    "evidence_page_1": [
+      "REP-019"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-020",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-020?",
+    "query_ar": "أين نحفظ التقرير REP-020؟",
+    "evidence_page_1": [
+      "REP-020"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-021",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-021?",
+    "query_ar": "أين نحفظ التقرير REP-021؟",
+    "evidence_page_1": [
+      "REP-021"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-022",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-022?",
+    "query_ar": "أين نحفظ التقرير REP-022؟",
+    "evidence_page_1": [
+      "REP-022"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-023",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-023?",
+    "query_ar": "أين نحفظ التقرير REP-023؟",
+    "evidence_page_1": [
+      "REP-023"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-024",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-024?",
+    "query_ar": "أين نحفظ التقرير REP-024؟",
+    "evidence_page_1": [
+      "REP-024"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-025",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-025?",
+    "query_ar": "أين نحفظ التقرير REP-025؟",
+    "evidence_page_1": [
+      "REP-025"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-026",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-026?",
+    "query_ar": "أين نحفظ التقرير REP-026؟",
+    "evidence_page_1": [
+      "REP-026"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-027",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-027?",
+    "query_ar": "أين نحفظ التقرير REP-027؟",
+    "evidence_page_1": [
+      "REP-027"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-028",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-028?",
+    "query_ar": "أين نحفظ التقرير REP-028؟",
+    "evidence_page_1": [
+      "REP-028"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-029",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-029?",
+    "query_ar": "أين نحفظ التقرير REP-029؟",
+    "evidence_page_1": [
+      "REP-029"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-030",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-030?",
+    "query_ar": "أين نحفظ التقرير REP-030؟",
+    "evidence_page_1": [
+      "REP-030"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-031",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-031?",
+    "query_ar": "أين نحفظ التقرير REP-031؟",
+    "evidence_page_1": [
+      "REP-031"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-032",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-032?",
+    "query_ar": "أين نحفظ التقرير REP-032؟",
+    "evidence_page_1": [
+      "REP-032"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-033",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-033?",
+    "query_ar": "أين نحفظ التقرير REP-033؟",
+    "evidence_page_1": [
+      "REP-033"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-034",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-034?",
+    "query_ar": "أين نحفظ التقرير REP-034؟",
+    "evidence_page_1": [
+      "REP-034"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-035",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-035?",
+    "query_ar": "أين نحفظ التقرير REP-035؟",
+    "evidence_page_1": [
+      "REP-035"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-036",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-036?",
+    "query_ar": "أين نحفظ التقرير REP-036؟",
+    "evidence_page_1": [
+      "REP-036"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-037",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-037?",
+    "query_ar": "أين نحفظ التقرير REP-037؟",
+    "evidence_page_1": [
+      "REP-037"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-038",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-038?",
+    "query_ar": "أين نحفظ التقرير REP-038؟",
+    "evidence_page_1": [
+      "REP-038"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-039",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-039?",
+    "query_ar": "أين نحفظ التقرير REP-039؟",
+    "evidence_page_1": [
+      "REP-039"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-040",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-040?",
+    "query_ar": "أين نحفظ التقرير REP-040؟",
+    "evidence_page_1": [
+      "REP-040"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-041",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-041?",
+    "query_ar": "أين نحفظ التقرير REP-041؟",
+    "evidence_page_1": [
+      "REP-041"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-042",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-042?",
+    "query_ar": "أين نحفظ التقرير REP-042؟",
+    "evidence_page_1": [
+      "REP-042"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-043",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-043?",
+    "query_ar": "أين نحفظ التقرير REP-043؟",
+    "evidence_page_1": [
+      "REP-043"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-044",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-044?",
+    "query_ar": "أين نحفظ التقرير REP-044؟",
+    "evidence_page_1": [
+      "REP-044"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-045",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-045?",
+    "query_ar": "أين نحفظ التقرير REP-045؟",
+    "evidence_page_1": [
+      "REP-045"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-046",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-046?",
+    "query_ar": "أين نحفظ التقرير REP-046؟",
+    "evidence_page_1": [
+      "REP-046"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-047",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-047?",
+    "query_ar": "أين نحفظ التقرير REP-047؟",
+    "evidence_page_1": [
+      "REP-047"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-048",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-048?",
+    "query_ar": "أين نحفظ التقرير REP-048؟",
+    "evidence_page_1": [
+      "REP-048"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-049",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-049?",
+    "query_ar": "أين نحفظ التقرير REP-049؟",
+    "evidence_page_1": [
+      "REP-049"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-050",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-050?",
+    "query_ar": "أين نحفظ التقرير REP-050؟",
+    "evidence_page_1": [
+      "REP-050"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-051",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-051?",
+    "query_ar": "أين نحفظ التقرير REP-051؟",
+    "evidence_page_1": [
+      "REP-051"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-052",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-052?",
+    "query_ar": "أين نحفظ التقرير REP-052؟",
+    "evidence_page_1": [
+      "REP-052"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-053",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-053?",
+    "query_ar": "أين نحفظ التقرير REP-053؟",
+    "evidence_page_1": [
+      "REP-053"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-054",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-054?",
+    "query_ar": "أين نحفظ التقرير REP-054؟",
+    "evidence_page_1": [
+      "REP-054"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-055",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-055?",
+    "query_ar": "أين نحفظ التقرير REP-055؟",
+    "evidence_page_1": [
+      "REP-055"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-056",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-056?",
+    "query_ar": "أين نحفظ التقرير REP-056؟",
+    "evidence_page_1": [
+      "REP-056"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-057",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-057?",
+    "query_ar": "أين نحفظ التقرير REP-057؟",
+    "evidence_page_1": [
+      "REP-057"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-058",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-058?",
+    "query_ar": "أين نحفظ التقرير REP-058؟",
+    "evidence_page_1": [
+      "REP-058"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-059",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-059?",
+    "query_ar": "أين نحفظ التقرير REP-059؟",
+    "evidence_page_1": [
+      "REP-059"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-060",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-060?",
+    "query_ar": "أين نحفظ التقرير REP-060؟",
+    "evidence_page_1": [
+      "REP-060"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-061",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-061?",
+    "query_ar": "أين نحفظ التقرير REP-061؟",
+    "evidence_page_1": [
+      "REP-061"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-062",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-062?",
+    "query_ar": "أين نحفظ التقرير REP-062؟",
+    "evidence_page_1": [
+      "REP-062"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-063",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-063?",
+    "query_ar": "أين نحفظ التقرير REP-063؟",
+    "evidence_page_1": [
+      "REP-063"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-064",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-064?",
+    "query_ar": "أين نحفظ التقرير REP-064؟",
+    "evidence_page_1": [
+      "REP-064"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-065",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-065?",
+    "query_ar": "أين نحفظ التقرير REP-065؟",
+    "evidence_page_1": [
+      "REP-065"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-066",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-066?",
+    "query_ar": "أين نحفظ التقرير REP-066؟",
+    "evidence_page_1": [
+      "REP-066"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-067",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-067?",
+    "query_ar": "أين نحفظ التقرير REP-067؟",
+    "evidence_page_1": [
+      "REP-067"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-068",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-068?",
+    "query_ar": "أين نحفظ التقرير REP-068؟",
+    "evidence_page_1": [
+      "REP-068"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-069",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-069?",
+    "query_ar": "أين نحفظ التقرير REP-069؟",
+    "evidence_page_1": [
+      "REP-069"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-070",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-070?",
+    "query_ar": "أين نحفظ التقرير REP-070؟",
+    "evidence_page_1": [
+      "REP-070"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-071",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-071?",
+    "query_ar": "أين نحفظ التقرير REP-071؟",
+    "evidence_page_1": [
+      "REP-071"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-072",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-072?",
+    "query_ar": "أين نحفظ التقرير REP-072؟",
+    "evidence_page_1": [
+      "REP-072"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-073",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-073?",
+    "query_ar": "أين نحفظ التقرير REP-073؟",
+    "evidence_page_1": [
+      "REP-073"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-074",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-074?",
+    "query_ar": "أين نحفظ التقرير REP-074؟",
+    "evidence_page_1": [
+      "REP-074"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-075",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-075?",
+    "query_ar": "أين نحفظ التقرير REP-075؟",
+    "evidence_page_1": [
+      "REP-075"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-076",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-076?",
+    "query_ar": "أين نحفظ التقرير REP-076؟",
+    "evidence_page_1": [
+      "REP-076"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-077",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-077?",
+    "query_ar": "أين نحفظ التقرير REP-077؟",
+    "evidence_page_1": [
+      "REP-077"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-078",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-078?",
+    "query_ar": "أين نحفظ التقرير REP-078؟",
+    "evidence_page_1": [
+      "REP-078"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-079",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-079?",
+    "query_ar": "أين نحفظ التقرير REP-079؟",
+    "evidence_page_1": [
+      "REP-079"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-080",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-080?",
+    "query_ar": "أين نحفظ التقرير REP-080؟",
+    "evidence_page_1": [
+      "REP-080"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-081",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-081?",
+    "query_ar": "أين نحفظ التقرير REP-081؟",
+    "evidence_page_1": [
+      "REP-081"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-082",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-082?",
+    "query_ar": "أين نحفظ التقرير REP-082؟",
+    "evidence_page_1": [
+      "REP-082"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-083",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-083?",
+    "query_ar": "أين نحفظ التقرير REP-083؟",
+    "evidence_page_1": [
+      "REP-083"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-084",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-084?",
+    "query_ar": "أين نحفظ التقرير REP-084؟",
+    "evidence_page_1": [
+      "REP-084"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-085",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-085?",
+    "query_ar": "أين نحفظ التقرير REP-085؟",
+    "evidence_page_1": [
+      "REP-085"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-086",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-086?",
+    "query_ar": "أين نحفظ التقرير REP-086؟",
+    "evidence_page_1": [
+      "REP-086"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-087",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-087?",
+    "query_ar": "أين نحفظ التقرير REP-087؟",
+    "evidence_page_1": [
+      "REP-087"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-088",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-088?",
+    "query_ar": "أين نحفظ التقرير REP-088؟",
+    "evidence_page_1": [
+      "REP-088"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-089",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-089?",
+    "query_ar": "أين نحفظ التقرير REP-089؟",
+    "evidence_page_1": [
+      "REP-089"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-090",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-090?",
+    "query_ar": "أين نحفظ التقرير REP-090؟",
+    "evidence_page_1": [
+      "REP-090"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-091",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-091?",
+    "query_ar": "أين نحفظ التقرير REP-091؟",
+    "evidence_page_1": [
+      "REP-091"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-092",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-092?",
+    "query_ar": "أين نحفظ التقرير REP-092؟",
+    "evidence_page_1": [
+      "REP-092"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-093",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-093?",
+    "query_ar": "أين نحفظ التقرير REP-093؟",
+    "evidence_page_1": [
+      "REP-093"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-094",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-094?",
+    "query_ar": "أين نحفظ التقرير REP-094؟",
+    "evidence_page_1": [
+      "REP-094"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-095",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-095?",
+    "query_ar": "أين نحفظ التقرير REP-095؟",
+    "evidence_page_1": [
+      "REP-095"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-096",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-096?",
+    "query_ar": "أين نحفظ التقرير REP-096؟",
+    "evidence_page_1": [
+      "REP-096"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-097",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-097?",
+    "query_ar": "أين نحفظ التقرير REP-097؟",
+    "evidence_page_1": [
+      "REP-097"
+    ],
+    "expected": {
+      "category": "Training delivery",
+      "owner": "Training",
+      "folder": "Shared/Training/Delivery",
+      "tags": [
+        "attendance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-098",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-098?",
+    "query_ar": "أين نحفظ التقرير REP-098؟",
+    "evidence_page_1": [
+      "REP-098"
+    ],
+    "expected": {
+      "category": "Equipment inspection",
+      "owner": "Technical",
+      "folder": "Shared/Technical/Inspections",
+      "tags": [
+        "maintenance"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-099",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-099?",
+    "query_ar": "أين نحفظ التقرير REP-099؟",
+    "evidence_page_1": [
+      "REP-099"
+    ],
+    "expected": {
+      "category": "Programme evaluation",
+      "owner": "Quality",
+      "folder": "Shared/Quality/Evaluations",
+      "tags": [
+        "feedback"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "REP-100",
+    "user": "reviewer",
+    "query_en": "Where should we file REP-100?",
+    "query_ar": "أين نحفظ التقرير REP-100؟",
+    "evidence_page_1": [
+      "REP-100"
+    ],
+    "expected": {
+      "category": "Partner visit",
+      "owner": "Partnerships",
+      "folder": "Shared/Partnerships/Visits",
+      "tags": [
+        "visit"
+      ],
+      "confirm": true,
+      "allow_override": true
+    }
+  },
+  {
+    "case_id": "FIN-001",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-001?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-001؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-001",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-001?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-001؟",
+    "evidence_page_1": [
+      "FIN-001"
+    ],
+    "expected": {
+      "jod": 700
+    }
+  },
+  {
+    "case_id": "FIN-002",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-002?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-002؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-002",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-002?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-002؟",
+    "evidence_page_1": [
+      "FIN-002"
+    ],
+    "expected": {
+      "jod": 717
+    }
+  },
+  {
+    "case_id": "FIN-003",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-003?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-003؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-003",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-003?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-003؟",
+    "evidence_page_1": [
+      "FIN-003"
+    ],
+    "expected": {
+      "jod": 734
+    }
+  },
+  {
+    "case_id": "FIN-004",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-004?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-004؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-004",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-004?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-004؟",
+    "evidence_page_1": [
+      "FIN-004"
+    ],
+    "expected": {
+      "jod": 751
+    }
+  },
+  {
+    "case_id": "FIN-005",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-005?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-005؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-005",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-005?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-005؟",
+    "evidence_page_1": [
+      "FIN-005"
+    ],
+    "expected": {
+      "jod": 768
+    }
+  },
+  {
+    "case_id": "FIN-006",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-006?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-006؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-006",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-006?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-006؟",
+    "evidence_page_1": [
+      "FIN-006"
+    ],
+    "expected": {
+      "jod": 785
+    }
+  },
+  {
+    "case_id": "FIN-007",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-007?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-007؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-007",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-007?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-007؟",
+    "evidence_page_1": [
+      "FIN-007"
+    ],
+    "expected": {
+      "jod": 802
+    }
+  },
+  {
+    "case_id": "FIN-008",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-008?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-008؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-008",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-008?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-008؟",
+    "evidence_page_1": [
+      "FIN-008"
+    ],
+    "expected": {
+      "jod": 819
+    }
+  },
+  {
+    "case_id": "FIN-009",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-009?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-009؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-009",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-009?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-009؟",
+    "evidence_page_1": [
+      "FIN-009"
+    ],
+    "expected": {
+      "jod": 836
+    }
+  },
+  {
+    "case_id": "FIN-010",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-010?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-010؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-010",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-010?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-010؟",
+    "evidence_page_1": [
+      "FIN-010"
+    ],
+    "expected": {
+      "jod": 853
+    }
+  },
+  {
+    "case_id": "FIN-011",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-011?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-011؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-011",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-011?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-011؟",
+    "evidence_page_1": [
+      "FIN-011"
+    ],
+    "expected": {
+      "jod": 870
+    }
+  },
+  {
+    "case_id": "FIN-012",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-012?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-012؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-012",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-012?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-012؟",
+    "evidence_page_1": [
+      "FIN-012"
+    ],
+    "expected": {
+      "jod": 887
+    }
+  },
+  {
+    "case_id": "FIN-013",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-013?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-013؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-013",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-013?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-013؟",
+    "evidence_page_1": [
+      "FIN-013"
+    ],
+    "expected": {
+      "jod": 904
+    }
+  },
+  {
+    "case_id": "FIN-014",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-014?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-014؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-014",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-014?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-014؟",
+    "evidence_page_1": [
+      "FIN-014"
+    ],
+    "expected": {
+      "jod": 921
+    }
+  },
+  {
+    "case_id": "FIN-015",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-015?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-015؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-015",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-015?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-015؟",
+    "evidence_page_1": [
+      "FIN-015"
+    ],
+    "expected": {
+      "jod": 938
+    }
+  },
+  {
+    "case_id": "FIN-016",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-016?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-016؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-016",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-016?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-016؟",
+    "evidence_page_1": [
+      "FIN-016"
+    ],
+    "expected": {
+      "jod": 955
+    }
+  },
+  {
+    "case_id": "FIN-017",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-017?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-017؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-017",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-017?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-017؟",
+    "evidence_page_1": [
+      "FIN-017"
+    ],
+    "expected": {
+      "jod": 972
+    }
+  },
+  {
+    "case_id": "FIN-018",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-018?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-018؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-018",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-018?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-018؟",
+    "evidence_page_1": [
+      "FIN-018"
+    ],
+    "expected": {
+      "jod": 989
+    }
+  },
+  {
+    "case_id": "FIN-019",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-019?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-019؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-019",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-019?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-019؟",
+    "evidence_page_1": [
+      "FIN-019"
+    ],
+    "expected": {
+      "jod": 1006
+    }
+  },
+  {
+    "case_id": "FIN-020",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-020?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-020؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-020",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-020?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-020؟",
+    "evidence_page_1": [
+      "FIN-020"
+    ],
+    "expected": {
+      "jod": 1023
+    }
+  },
+  {
+    "case_id": "FIN-021",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-021?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-021؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-021",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-021?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-021؟",
+    "evidence_page_1": [
+      "FIN-021"
+    ],
+    "expected": {
+      "jod": 1040
+    }
+  },
+  {
+    "case_id": "FIN-022",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-022?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-022؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-022",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-022?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-022؟",
+    "evidence_page_1": [
+      "FIN-022"
+    ],
+    "expected": {
+      "jod": 1057
+    }
+  },
+  {
+    "case_id": "FIN-023",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-023?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-023؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-023",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-023?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-023؟",
+    "evidence_page_1": [
+      "FIN-023"
+    ],
+    "expected": {
+      "jod": 1074
+    }
+  },
+  {
+    "case_id": "FIN-024",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-024?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-024؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-024",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-024?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-024؟",
+    "evidence_page_1": [
+      "FIN-024"
+    ],
+    "expected": {
+      "jod": 1091
+    }
+  },
+  {
+    "case_id": "FIN-025",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-025?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-025؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-025",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-025?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-025؟",
+    "evidence_page_1": [
+      "FIN-025"
+    ],
+    "expected": {
+      "jod": 1108
+    }
+  },
+  {
+    "case_id": "FIN-026",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-026?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-026؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-026",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-026?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-026؟",
+    "evidence_page_1": [
+      "FIN-026"
+    ],
+    "expected": {
+      "jod": 1125
+    }
+  },
+  {
+    "case_id": "FIN-027",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-027?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-027؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-027",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-027?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-027؟",
+    "evidence_page_1": [
+      "FIN-027"
+    ],
+    "expected": {
+      "jod": 1142
+    }
+  },
+  {
+    "case_id": "FIN-028",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-028?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-028؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-028",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-028?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-028؟",
+    "evidence_page_1": [
+      "FIN-028"
+    ],
+    "expected": {
+      "jod": 1159
+    }
+  },
+  {
+    "case_id": "FIN-029",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-029?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-029؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-029",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-029?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-029؟",
+    "evidence_page_1": [
+      "FIN-029"
+    ],
+    "expected": {
+      "jod": 1176
+    }
+  },
+  {
+    "case_id": "FIN-030",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-030?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-030؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-030",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-030?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-030؟",
+    "evidence_page_1": [
+      "FIN-030"
+    ],
+    "expected": {
+      "jod": 1193
+    }
+  },
+  {
+    "case_id": "FIN-031",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-031?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-031؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-031",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-031?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-031؟",
+    "evidence_page_1": [
+      "FIN-031"
+    ],
+    "expected": {
+      "jod": 1210
+    }
+  },
+  {
+    "case_id": "FIN-032",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-032?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-032؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-032",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-032?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-032؟",
+    "evidence_page_1": [
+      "FIN-032"
+    ],
+    "expected": {
+      "jod": 1227
+    }
+  },
+  {
+    "case_id": "FIN-033",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-033?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-033؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-033",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-033?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-033؟",
+    "evidence_page_1": [
+      "FIN-033"
+    ],
+    "expected": {
+      "jod": 1244
+    }
+  },
+  {
+    "case_id": "FIN-034",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-034?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-034؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-034",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-034?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-034؟",
+    "evidence_page_1": [
+      "FIN-034"
+    ],
+    "expected": {
+      "jod": 1261
+    }
+  },
+  {
+    "case_id": "FIN-035",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-035?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-035؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-035",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-035?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-035؟",
+    "evidence_page_1": [
+      "FIN-035"
+    ],
+    "expected": {
+      "jod": 1278
+    }
+  },
+  {
+    "case_id": "FIN-036",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-036?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-036؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-036",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-036?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-036؟",
+    "evidence_page_1": [
+      "FIN-036"
+    ],
+    "expected": {
+      "jod": 1295
+    }
+  },
+  {
+    "case_id": "FIN-037",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-037?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-037؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-037",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-037?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-037؟",
+    "evidence_page_1": [
+      "FIN-037"
+    ],
+    "expected": {
+      "jod": 1312
+    }
+  },
+  {
+    "case_id": "FIN-038",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-038?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-038؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-038",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-038?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-038؟",
+    "evidence_page_1": [
+      "FIN-038"
+    ],
+    "expected": {
+      "jod": 1329
+    }
+  },
+  {
+    "case_id": "FIN-039",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-039?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-039؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-039",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-039?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-039؟",
+    "evidence_page_1": [
+      "FIN-039"
+    ],
+    "expected": {
+      "jod": 1346
+    }
+  },
+  {
+    "case_id": "FIN-040",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-040?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-040؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-040",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-040?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-040؟",
+    "evidence_page_1": [
+      "FIN-040"
+    ],
+    "expected": {
+      "jod": 1363
+    }
+  },
+  {
+    "case_id": "FIN-041",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-041?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-041؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-041",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-041?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-041؟",
+    "evidence_page_1": [
+      "FIN-041"
+    ],
+    "expected": {
+      "jod": 1380
+    }
+  },
+  {
+    "case_id": "FIN-042",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-042?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-042؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-042",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-042?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-042؟",
+    "evidence_page_1": [
+      "FIN-042"
+    ],
+    "expected": {
+      "jod": 1397
+    }
+  },
+  {
+    "case_id": "FIN-043",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-043?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-043؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-043",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-043?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-043؟",
+    "evidence_page_1": [
+      "FIN-043"
+    ],
+    "expected": {
+      "jod": 1414
+    }
+  },
+  {
+    "case_id": "FIN-044",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-044?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-044؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-044",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-044?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-044؟",
+    "evidence_page_1": [
+      "FIN-044"
+    ],
+    "expected": {
+      "jod": 1431
+    }
+  },
+  {
+    "case_id": "FIN-045",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-045?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-045؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-045",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-045?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-045؟",
+    "evidence_page_1": [
+      "FIN-045"
+    ],
+    "expected": {
+      "jod": 1448
+    }
+  },
+  {
+    "case_id": "FIN-046",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-046?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-046؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-046",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-046?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-046؟",
+    "evidence_page_1": [
+      "FIN-046"
+    ],
+    "expected": {
+      "jod": 1465
+    }
+  },
+  {
+    "case_id": "FIN-047",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-047?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-047؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-047",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-047?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-047؟",
+    "evidence_page_1": [
+      "FIN-047"
+    ],
+    "expected": {
+      "jod": 1482
+    }
+  },
+  {
+    "case_id": "FIN-048",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-048?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-048؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-048",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-048?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-048؟",
+    "evidence_page_1": [
+      "FIN-048"
+    ],
+    "expected": {
+      "jod": 1499
+    }
+  },
+  {
+    "case_id": "FIN-049",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-049?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-049؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-049",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-049?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-049؟",
+    "evidence_page_1": [
+      "FIN-049"
+    ],
+    "expected": {
+      "jod": 1516
+    }
+  },
+  {
+    "case_id": "FIN-050",
+    "user": "staff",
+    "query_en": "What allowance was approved in FIN-050?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-050؟",
+    "evidence_page_1": [],
+    "expected": {
+      "unavailable": true,
+      "hide_title_snippet_content": true
+    }
+  },
+  {
+    "case_id": "FIN-050",
+    "user": "finance",
+    "query_en": "What allowance was approved in FIN-050?",
+    "query_ar": "ما قيمة البدل المعتمد في FIN-050؟",
+    "evidence_page_1": [
+      "FIN-050"
+    ],
+    "expected": {
+      "jod": 1533
+    }
+  },
+  {
+    "case_id": "missing",
+    "user": "staff",
+    "query_en": "What is the overseas travel allowance?",
+    "query_ar": "ما قيمة بدل السفر للخارج؟",
+    "evidence_page_1": [],
+    "expected": {
+      "insufficient_evidence": true
+    }
+  }
+]

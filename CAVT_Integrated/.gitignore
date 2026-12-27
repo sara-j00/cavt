@@ -1,0 +1,11 @@
+.cavt-data/
+.venv/
+__pycache__/
+.env
+.openai.env
+vectors.npy
+filing_log.jsonl
+node_modules/
+*.db
+*.db-*
+tmp*/

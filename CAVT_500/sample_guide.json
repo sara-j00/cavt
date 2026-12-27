@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Training delivery",
+    "department": "Training",
+    "folder": "Shared/Training/Delivery",
+    "tags": [
+      "attendance"
+    ],
+    "report_ar": "تقرير تنفيذ دورة",
+    "report_en": "Course delivery report"
+  },
+  {
+    "category": "Equipment inspection",
+    "department": "Technical",
+    "folder": "Shared/Technical/Inspections",
+    "tags": [
+      "maintenance"
+    ],
+    "report_ar": "تقرير فحص المشغل",
+    "report_en": "Workshop inspection"
+  },
+  {
+    "category": "Programme evaluation",
+    "department": "Quality",
+    "folder": "Shared/Quality/Evaluations",
+    "tags": [
+      "feedback"
+    ],
+    "report_ar": "تقييم برنامج تدريبي",
+    "report_en": "Programme evaluation"
+  },
+  {
+    "category": "Partner visit",
+    "department": "Partnerships",
+    "folder": "Shared/Partnerships/Visits",
+    "tags": [
+      "visit"
+    ],
+    "report_ar": "تقرير زيارة شريك",
+    "report_en": "Partner visit report"
+  }
+]
