@@ -1,0 +1,3 @@
+-r requirements.txt
+openai>=1.70
+sentence-transformers>=3

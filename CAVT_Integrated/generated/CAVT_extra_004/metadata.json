@@ -1,0 +1,97 @@
+[
+  {
+    "id": "SCAN-001",
+    "case_id": "SCAN-001",
+    "title": "Scanned page scan1.jpeg",
+    "date": "2026-12-27",
+    "path": "docs/SCAN-001.txt",
+    "source": "Shared",
+    "type": "scan",
+    "language": "ar",
+    "quality": "scanned",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "SCAN-002",
+    "case_id": "SCAN-002",
+    "title": "Scanned page scan2.jpeg",
+    "date": "2026-12-27",
+    "path": "docs/SCAN-002.txt",
+    "source": "Shared",
+    "type": "scan",
+    "language": "ar",
+    "quality": "scanned",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "SCAN-003",
+    "case_id": "SCAN-003",
+    "title": "Scanned page scan3.jpeg",
+    "date": "2026-12-27",
+    "path": "docs/SCAN-003.txt",
+    "source": "Shared",
+    "type": "scan",
+    "language": "ar",
+    "quality": "scanned",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "SCAN-004",
+    "case_id": "SCAN-004",
+    "title": "Scanned page scan4.jpeg",
+    "date": "2026-12-27",
+    "path": "docs/SCAN-004.txt",
+    "source": "Shared",
+    "type": "scan",
+    "language": "en",
+    "quality": "scanned",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  },
+  {
+    "id": "SCAN-005",
+    "case_id": "SCAN-005",
+    "title": "Scanned page scan5.jpeg",
+    "date": "2026-12-27",
+    "path": "docs/SCAN-005.txt",
+    "source": "Shared",
+    "type": "scan",
+    "language": "en",
+    "quality": "scanned",
+    "version": 1,
+    "status": "issued",
+    "parent_id": null,
+    "allowed_roles": [
+      "staff",
+      "reviewer",
+      "finance"
+    ]
+  }
+]
